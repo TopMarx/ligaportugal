@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "generated_at": "2026-11-10T16:50:03.570287+00:00",
+  "generated_at": "2026-12-02T12:50:06.611951+00:00",
   "players": [
     {
       "player_id": 335,
@@ -5655,42 +5655,6 @@
       ]
     },
     {
-      "player_id": 54,
-      "opta_id": 490994,
-      "first_name": "André Nogueira",
-      "second_name": "Gomes",
-      "web_name": "André Gomes",
-      "known_name": "",
-      "position": "GK",
-      "history_past": [
-        {
-          "season_name": "2025/26",
-          "element_code": 490994,
-          "start_cost": 45,
-          "end_cost": 46,
-          "total_points": 81,
-          "minutes": 2250,
-          "goals_scored": 0,
-          "assists": 0,
-          "clean_sheets": 6,
-          "goals_conceded": 41,
-          "penalties_saved": 1,
-          "penalties_missed": 0,
-          "yellow_cards": 4,
-          "red_cards": 0,
-          "saves": 71,
-          "own_goals": 0,
-          "attacking_bonus": 0,
-          "defending_bonus": 0,
-          "winning_goals": 0,
-          "key_passes": 0,
-          "clearances_blocks_interceptions": 201,
-          "recoveries": 0,
-          "shots_on_target": 0
-        }
-      ]
-    },
-    {
       "player_id": 158,
       "opta_id": 701878,
       "first_name": "Kauan de Souza",
@@ -5721,6 +5685,42 @@
           "winning_goals": 0,
           "key_passes": 1,
           "clearances_blocks_interceptions": 4,
+          "recoveries": 0,
+          "shots_on_target": 0
+        }
+      ]
+    },
+    {
+      "player_id": 54,
+      "opta_id": 490994,
+      "first_name": "André Nogueira",
+      "second_name": "Gomes",
+      "web_name": "André Gomes",
+      "known_name": "",
+      "position": "GK",
+      "history_past": [
+        {
+          "season_name": "2025/26",
+          "element_code": 490994,
+          "start_cost": 45,
+          "end_cost": 46,
+          "total_points": 81,
+          "minutes": 2250,
+          "goals_scored": 0,
+          "assists": 0,
+          "clean_sheets": 6,
+          "goals_conceded": 41,
+          "penalties_saved": 1,
+          "penalties_missed": 0,
+          "yellow_cards": 4,
+          "red_cards": 0,
+          "saves": 71,
+          "own_goals": 0,
+          "attacking_bonus": 0,
+          "defending_bonus": 0,
+          "winning_goals": 0,
+          "key_passes": 0,
+          "clearances_blocks_interceptions": 201,
           "recoveries": 0,
           "shots_on_target": 0
         }
@@ -8355,42 +8355,6 @@
       ]
     },
     {
-      "player_id": 169,
-      "opta_id": 614419,
-      "first_name": "Julián",
-      "second_name": "Martínez",
-      "web_name": "Julián Martínez",
-      "known_name": "",
-      "position": "DEF",
-      "history_past": [
-        {
-          "season_name": "2025/26",
-          "element_code": 614419,
-          "start_cost": 45,
-          "end_cost": 41,
-          "total_points": 18,
-          "minutes": 639,
-          "goals_scored": 0,
-          "assists": 0,
-          "clean_sheets": 1,
-          "goals_conceded": 14,
-          "penalties_saved": 0,
-          "penalties_missed": 0,
-          "yellow_cards": 1,
-          "red_cards": 0,
-          "saves": 0,
-          "own_goals": 0,
-          "attacking_bonus": 0,
-          "defending_bonus": 4,
-          "winning_goals": 0,
-          "key_passes": 0,
-          "clearances_blocks_interceptions": 56,
-          "recoveries": 0,
-          "shots_on_target": 0
-        }
-      ]
-    },
-    {
       "player_id": 479,
       "opta_id": 546934,
       "first_name": "Gabri",
@@ -8421,6 +8385,42 @@
           "winning_goals": 0,
           "key_passes": 11,
           "clearances_blocks_interceptions": 103,
+          "recoveries": 0,
+          "shots_on_target": 0
+        }
+      ]
+    },
+    {
+      "player_id": 169,
+      "opta_id": 614419,
+      "first_name": "Julián",
+      "second_name": "Martínez",
+      "web_name": "Julián Martínez",
+      "known_name": "",
+      "position": "DEF",
+      "history_past": [
+        {
+          "season_name": "2025/26",
+          "element_code": 614419,
+          "start_cost": 45,
+          "end_cost": 41,
+          "total_points": 18,
+          "minutes": 639,
+          "goals_scored": 0,
+          "assists": 0,
+          "clean_sheets": 1,
+          "goals_conceded": 14,
+          "penalties_saved": 0,
+          "penalties_missed": 0,
+          "yellow_cards": 1,
+          "red_cards": 0,
+          "saves": 0,
+          "own_goals": 0,
+          "attacking_bonus": 0,
+          "defending_bonus": 4,
+          "winning_goals": 0,
+          "key_passes": 0,
+          "clearances_blocks_interceptions": 56,
           "recoveries": 0,
           "shots_on_target": 0
         }
@@ -8679,19 +8679,19 @@
       ]
     },
     {
-      "player_id": 157,
-      "opta_id": 514692,
-      "first_name": "Mateus Oliveira",
+      "player_id": 153,
+      "opta_id": 564255,
+      "first_name": "Junior Armando",
       "second_name": "Mendes",
-      "web_name": "Mateus",
+      "web_name": "Junior Mendes",
       "known_name": "",
-      "position": "GK",
+      "position": "MID",
       "history_past": [
         {
           "season_name": "2025/26",
-          "element_code": 514692,
-          "start_cost": 40,
-          "end_cost": 40,
+          "element_code": 564255,
+          "start_cost": 50,
+          "end_cost": 49,
           "total_points": 0,
           "minutes": 0,
           "goals_scored": 0,
@@ -8715,19 +8715,19 @@
       ]
     },
     {
-      "player_id": 153,
-      "opta_id": 564255,
-      "first_name": "Junior Armando",
+      "player_id": 157,
+      "opta_id": 514692,
+      "first_name": "Mateus Oliveira",
       "second_name": "Mendes",
-      "web_name": "Junior Mendes",
+      "web_name": "Mateus",
       "known_name": "",
-      "position": "MID",
+      "position": "GK",
       "history_past": [
         {
           "season_name": "2025/26",
-          "element_code": 564255,
-          "start_cost": 50,
-          "end_cost": 49,
+          "element_code": 514692,
+          "start_cost": 40,
+          "end_cost": 40,
           "total_points": 0,
           "minutes": 0,
           "goals_scored": 0,
@@ -10767,42 +10767,6 @@
       ]
     },
     {
-      "player_id": 231,
-      "opta_id": 677417,
-      "first_name": "Gonzalo",
-      "second_name": "Pastor",
-      "web_name": "Gonzalo Pastor",
-      "known_name": "",
-      "position": "MID",
-      "history_past": [
-        {
-          "season_name": "2025/26",
-          "element_code": 677417,
-          "start_cost": 45,
-          "end_cost": 45,
-          "total_points": 1,
-          "minutes": 35,
-          "goals_scored": 0,
-          "assists": 0,
-          "clean_sheets": 0,
-          "goals_conceded": 1,
-          "penalties_saved": 0,
-          "penalties_missed": 0,
-          "yellow_cards": 1,
-          "red_cards": 0,
-          "saves": 0,
-          "own_goals": 0,
-          "attacking_bonus": 0,
-          "defending_bonus": 0,
-          "winning_goals": 0,
-          "key_passes": 0,
-          "clearances_blocks_interceptions": 1,
-          "recoveries": 0,
-          "shots_on_target": 0
-        }
-      ]
-    },
-    {
       "player_id": 383,
       "opta_id": 436216,
       "first_name": "Alfonso",
@@ -10833,6 +10797,42 @@
           "winning_goals": 0,
           "key_passes": 0,
           "clearances_blocks_interceptions": 0,
+          "recoveries": 0,
+          "shots_on_target": 0
+        }
+      ]
+    },
+    {
+      "player_id": 231,
+      "opta_id": 677417,
+      "first_name": "Gonzalo",
+      "second_name": "Pastor",
+      "web_name": "Gonzalo Pastor",
+      "known_name": "",
+      "position": "MID",
+      "history_past": [
+        {
+          "season_name": "2025/26",
+          "element_code": 677417,
+          "start_cost": 45,
+          "end_cost": 45,
+          "total_points": 1,
+          "minutes": 35,
+          "goals_scored": 0,
+          "assists": 0,
+          "clean_sheets": 0,
+          "goals_conceded": 1,
+          "penalties_saved": 0,
+          "penalties_missed": 0,
+          "yellow_cards": 1,
+          "red_cards": 0,
+          "saves": 0,
+          "own_goals": 0,
+          "attacking_bonus": 0,
+          "defending_bonus": 0,
+          "winning_goals": 0,
+          "key_passes": 0,
+          "clearances_blocks_interceptions": 1,
           "recoveries": 0,
           "shots_on_target": 0
         }
@@ -12891,42 +12891,6 @@
       ]
     },
     {
-      "player_id": 272,
-      "opta_id": 576662,
-      "first_name": "Tiago",
-      "second_name": "Silva",
-      "web_name": "Tiago Silva",
-      "known_name": "",
-      "position": "MID",
-      "history_past": [
-        {
-          "season_name": "2025/26",
-          "element_code": 576662,
-          "start_cost": 45,
-          "end_cost": 45,
-          "total_points": 0,
-          "minutes": 0,
-          "goals_scored": 0,
-          "assists": 0,
-          "clean_sheets": 0,
-          "goals_conceded": 0,
-          "penalties_saved": 0,
-          "penalties_missed": 0,
-          "yellow_cards": 0,
-          "red_cards": 0,
-          "saves": 0,
-          "own_goals": 0,
-          "attacking_bonus": 0,
-          "defending_bonus": 0,
-          "winning_goals": 0,
-          "key_passes": 0,
-          "clearances_blocks_interceptions": 0,
-          "recoveries": 0,
-          "shots_on_target": 0
-        }
-      ]
-    },
-    {
       "player_id": 441,
       "opta_id": 514530,
       "first_name": "Manuel Jorge",
@@ -12957,6 +12921,42 @@
           "winning_goals": 0,
           "key_passes": 3,
           "clearances_blocks_interceptions": 14,
+          "recoveries": 0,
+          "shots_on_target": 0
+        }
+      ]
+    },
+    {
+      "player_id": 272,
+      "opta_id": 576662,
+      "first_name": "Tiago",
+      "second_name": "Silva",
+      "web_name": "Tiago Silva",
+      "known_name": "",
+      "position": "MID",
+      "history_past": [
+        {
+          "season_name": "2025/26",
+          "element_code": 576662,
+          "start_cost": 45,
+          "end_cost": 45,
+          "total_points": 0,
+          "minutes": 0,
+          "goals_scored": 0,
+          "assists": 0,
+          "clean_sheets": 0,
+          "goals_conceded": 0,
+          "penalties_saved": 0,
+          "penalties_missed": 0,
+          "yellow_cards": 0,
+          "red_cards": 0,
+          "saves": 0,
+          "own_goals": 0,
+          "attacking_bonus": 0,
+          "defending_bonus": 0,
+          "winning_goals": 0,
+          "key_passes": 0,
+          "clearances_blocks_interceptions": 0,
           "recoveries": 0,
           "shots_on_target": 0
         }

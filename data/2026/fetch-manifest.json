@@ -1,12 +1,12 @@
 {
   "season": 2026,
-  "fetch_type": "waiting",
-  "last_run": "2026-12-02T02:31:02.831001+00:00",
+  "fetch_type": "gw_closure",
+  "last_run": "2026-12-02T12:50:05.262911+00:00",
   "current_gw": 12,
-  "last_closed_gw": 11,
+  "last_closed_gw": 12,
   "expected_count": 700,
   "fetched_count": 700,
   "failed_ids": [],
   "completed": true,
-  "reason": "GW12 finished but data_checked is False"
+  "event_status": "event-status unavailable"
 }

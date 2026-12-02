@@ -120,14 +120,25 @@ gw,11,8,592,509771,Ian Luccas,MID,7,False
 gw,11,9,55,628793,Selvi Clua Oya,MID,7,False
 gw,11,10,304,653517,Walace dos Santos França,FWD,8,False
 gw,11,11,442,212690,Vangelis Pavlidis,FWD,8,False
-season,,1,208,204838,Ignacio de Arruabarrena,GK,56,False
-season,,2,187,490862,José Fontán,DEF,64,False
-season,,3,265,171771,Jan Kacper Bednarek,DEF,64,False
-season,,4,269,440854,Jakub Kiwior,DEF,60,False
-season,,5,431,550342,Samuel Dahl,DEF,58,False
-season,,6,436,575216,Gianluca Prestianni,MID,93,True
-season,,7,264,514189,Gabriel Veiga Novas,MID,73,False
-season,,8,126,516038,Abraham Ayomide Marcus,MID,57,False
-season,,9,442,212690,Vangelis Pavlidis,FWD,88,False
-season,,10,536,432838,Luis Javier Suárez Charris,FWD,59,False
-season,,11,9,444993,André Clóvis Silva Filho,FWD,53,False
+gw,12,1,28,218495,Patrick Sequeira,GK,8,False
+gw,12,2,259,586843,Alberto Oliveira Baio,DEF,12,False
+gw,12,3,488,531827,Gustaf Lagerbielke,DEF,10,False
+gw,12,4,391,653779,Henrique Fernandes da Silva,DEF,8,False
+gw,12,5,565,431677,Orest Zinoviyovych Lebedenko,DEF,8,False
+gw,12,6,294,181442,Murilo de Souza Costa,MID,12,False
+gw,12,7,264,514189,Gabriel Veiga Novas,MID,12,False
+gw,12,8,282,562515,Santiago García,MID,10,False
+gw,12,9,658,575204,Claudio Echeverri,MID,10,False
+gw,12,10,396,697414,José Luís Rocha Tavares,MID,9,False
+gw,12,11,442,212690,Vangelis Pavlidis,FWD,16,True
+season,,1,208,204838,Ignacio de Arruabarrena,GK,63,False
+season,,2,265,171771,Jan Kacper Bednarek,DEF,71,False
+season,,3,187,490862,José Fontán,DEF,70,False
+season,,4,269,440854,Jakub Kiwior,DEF,66,False
+season,,5,431,550342,Samuel Dahl,DEF,64,False
+season,,6,436,575216,Gianluca Prestianni,MID,96,False
+season,,7,264,514189,Gabriel Veiga Novas,MID,85,False
+season,,8,262,590186,Victor Mow Froholdt,MID,61,False
+season,,9,126,516038,Abraham Ayomide Marcus,MID,58,False
+season,,10,442,212690,Vangelis Pavlidis,FWD,104,True
+season,,11,536,432838,Luis Javier Suárez Charris,FWD,61,False

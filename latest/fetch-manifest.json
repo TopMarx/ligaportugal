@@ -1,9 +1,9 @@
 {
   "season": 2026,
-  "fetch_type": "active_gw",
-  "last_run": "2026-12-01T02:51:00.989009+00:00",
+  "fetch_type": "gw_closure",
+  "last_run": "2026-12-02T12:50:05.262911+00:00",
   "current_gw": 12,
-  "last_closed_gw": 11,
+  "last_closed_gw": 12,
   "expected_count": 700,
   "fetched_count": 700,
   "failed_ids": [],
