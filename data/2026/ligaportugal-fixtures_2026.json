@@ -20563,17 +20563,230 @@
     "code": 2654549,
     "event": 13,
     "finished": false,
-    "finished_provisional": false,
+    "finished_provisional": true,
     "id": 117,
     "kickoff_time": "2026-12-04T20:15:00Z",
-    "minutes": 0,
+    "minutes": 90,
     "provisional_start_time": false,
-    "started": false,
+    "started": true,
     "team_a": 17,
-    "team_a_score": null,
+    "team_a_score": 2,
     "team_h": 13,
-    "team_h_score": null,
-    "stats": []
+    "team_h_score": 3,
+    "stats": [
+      {
+        "identifier": "goals_scored",
+        "a": [
+          {
+            "value": 1,
+            "element": 376
+          }
+        ],
+        "h": [
+          {
+            "value": 2,
+            "element": 542
+          },
+          {
+            "value": 1,
+            "element": 524
+          }
+        ]
+      },
+      {
+        "identifier": "assists",
+        "a": [
+          {
+            "value": 1,
+            "element": 382
+          },
+          {
+            "value": 1,
+            "element": 595
+          }
+        ],
+        "h": [
+          {
+            "value": 1,
+            "element": 528
+          },
+          {
+            "value": 1,
+            "element": 546
+          }
+        ]
+      },
+      {
+        "identifier": "penalties_saved",
+        "a": [],
+        "h": []
+      },
+      {
+        "identifier": "penalties_missed",
+        "a": [],
+        "h": []
+      },
+      {
+        "identifier": "yellow_cards",
+        "a": [
+          {
+            "value": 1,
+            "element": 361
+          },
+          {
+            "value": 1,
+            "element": 376
+          },
+          {
+            "value": 1,
+            "element": 381
+          },
+          {
+            "value": 1,
+            "element": 382
+          },
+          {
+            "value": 1,
+            "element": 386
+          },
+          {
+            "value": 1,
+            "element": 595
+          }
+        ],
+        "h": [
+          {
+            "value": 1,
+            "element": 520
+          }
+        ]
+      },
+      {
+        "identifier": "red_cards",
+        "a": [],
+        "h": [
+          {
+            "value": 1,
+            "element": 519
+          }
+        ]
+      },
+      {
+        "identifier": "saves",
+        "a": [
+          {
+            "value": 4,
+            "element": 599
+          }
+        ],
+        "h": [
+          {
+            "value": 1,
+            "element": 653
+          }
+        ]
+      },
+      {
+        "identifier": "own_goals",
+        "a": [],
+        "h": [
+          {
+            "value": 1,
+            "element": 514
+          }
+        ]
+      },
+      {
+        "identifier": "attacking_bonus",
+        "a": [
+          {
+            "value": 1,
+            "element": 369
+          },
+          {
+            "value": 1,
+            "element": 377
+          }
+        ],
+        "h": [
+          {
+            "value": 1,
+            "element": 524
+          },
+          {
+            "value": 1,
+            "element": 528
+          },
+          {
+            "value": 1,
+            "element": 541
+          },
+          {
+            "value": 1,
+            "element": 545
+          }
+        ]
+      },
+      {
+        "identifier": "defending_bonus",
+        "a": [],
+        "h": [
+          {
+            "value": 2,
+            "element": 546
+          },
+          {
+            "value": 2,
+            "element": 547
+          }
+        ]
+      },
+      {
+        "identifier": "winning_goals",
+        "a": [],
+        "h": [
+          {
+            "value": 1,
+            "element": 524
+          }
+        ]
+      },
+      {
+        "identifier": "shots_on_target",
+        "a": [
+          {
+            "value": 1,
+            "element": 363
+          },
+          {
+            "value": 1,
+            "element": 376
+          }
+        ],
+        "h": [
+          {
+            "value": 2,
+            "element": 524
+          },
+          {
+            "value": 2,
+            "element": 542
+          },
+          {
+            "value": 1,
+            "element": 514
+          },
+          {
+            "value": 1,
+            "element": 528
+          },
+          {
+            "value": 1,
+            "element": 546
+          }
+        ]
+      }
+    ]
   },
   {
     "code": 2654546,

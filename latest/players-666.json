@@ -2,7 +2,7 @@
   "team_opta_id": 666,
   "team_name": "Gil Vicente FC",
   "season": 2026,
-  "generated_at": "2026-12-02T12:50:06.611951+00:00",
+  "generated_at": "2026-12-05T02:33:18.055215+00:00",
   "players": [
     {
       "player_id": 281,
@@ -5076,7 +5076,7 @@
       "opta_id": 562515,
       "first_name": "Santiago",
       "second_name": "García",
-      "web_name": "García",
+      "web_name": "Santi García",
       "known_name": "",
       "position": "MID",
       "history": [

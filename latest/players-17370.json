@@ -2,7 +2,7 @@
   "team_opta_id": 17370,
   "team_name": "Estrela Amadora",
   "season": 2026,
-  "generated_at": "2026-12-02T12:50:06.611951+00:00",
+  "generated_at": "2026-12-05T02:33:18.055215+00:00",
   "players": [
     {
       "player_id": 120,
@@ -5006,7 +5006,7 @@
       "opta_id": 696668,
       "first_name": "Santiago",
       "second_name": "Ferreira e Serra",
-      "web_name": "Ferreira Serra",
+      "web_name": "Santiago Serra",
       "known_name": "Santiago Serra",
       "position": "MID",
       "history": [
