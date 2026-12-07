@@ -1,21 +1,6 @@
 {
   "fixtures": [
     {
-      "id": 113,
-      "code": 2654545,
-      "team_h": 7,
-      "team_h_score": null,
-      "team_a": 18,
-      "team_a_score": null,
-      "event": 13,
-      "finished": false,
-      "minutes": 0,
-      "provisional_start_time": false,
-      "kickoff_time": "2026-12-06T20:30:00Z",
-      "event_name": "Jornada 13",
-      "is_home": true
-    },
-    {
       "id": 125,
       "code": 2654555,
       "team_h": 9,
@@ -751,6 +736,41 @@
       "selected": 3044,
       "transfers_in": 45,
       "transfers_out": 208
+    },
+    {
+      "element": 241,
+      "fixture": 113,
+      "opponent_team": 18,
+      "total_points": 12,
+      "was_home": true,
+      "kickoff_time": "2026-12-06T20:30:00Z",
+      "team_h_score": 3,
+      "team_a_score": 1,
+      "round": 13,
+      "modified": false,
+      "minutes": 77,
+      "goals_scored": 2,
+      "assists": 0,
+      "clean_sheets": 1,
+      "goals_conceded": 0,
+      "penalties_saved": 0,
+      "penalties_missed": 0,
+      "yellow_cards": 0,
+      "red_cards": 0,
+      "saves": 0,
+      "own_goals": 0,
+      "attacking_bonus": 0,
+      "defending_bonus": 0,
+      "winning_goals": 1,
+      "key_passes": 0,
+      "clearances_blocks_interceptions": 1,
+      "recoveries": 2,
+      "shots_on_target": 3,
+      "value": 61,
+      "transfers_balance": -11,
+      "selected": 3063,
+      "transfers_in": 112,
+      "transfers_out": 123
     }
   ],
   "history_past": []
