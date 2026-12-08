@@ -21164,6 +21164,10 @@
         "a": [
           {
             "value": 2,
+            "element": 262
+          },
+          {
+            "value": 2,
             "element": 265
           }
         ],
@@ -21372,11 +21376,11 @@
         "a": [
           {
             "value": 2,
-            "element": 187
+            "element": 194
           },
           {
             "value": 2,
-            "element": 194
+            "element": 205
           }
         ],
         "h": []
@@ -22190,17 +22194,237 @@
     "code": 2654541,
     "event": 13,
     "finished": false,
-    "finished_provisional": false,
+    "finished_provisional": true,
     "id": 109,
     "kickoff_time": "2026-12-07T20:15:00Z",
-    "minutes": 0,
+    "minutes": 90,
     "provisional_start_time": false,
-    "started": false,
+    "started": true,
     "team_a": 9,
-    "team_a_score": null,
+    "team_a_score": 2,
     "team_h": 16,
-    "team_h_score": null,
-    "stats": []
+    "team_h_score": 4,
+    "stats": [
+      {
+        "identifier": "goals_scored",
+        "a": [
+          {
+            "value": 1,
+            "element": 267
+          },
+          {
+            "value": 1,
+            "element": 636
+          }
+        ],
+        "h": [
+          {
+            "value": 1,
+            "element": 171
+          },
+          {
+            "value": 1,
+            "element": 637
+          },
+          {
+            "value": 1,
+            "element": 657
+          },
+          {
+            "value": 1,
+            "element": 681
+          }
+        ]
+      },
+      {
+        "identifier": "assists",
+        "a": [
+          {
+            "value": 1,
+            "element": 327
+          },
+          {
+            "value": 1,
+            "element": 636
+          }
+        ],
+        "h": [
+          {
+            "value": 1,
+            "element": 150
+          },
+          {
+            "value": 1,
+            "element": 167
+          },
+          {
+            "value": 1,
+            "element": 171
+          }
+        ]
+      },
+      {
+        "identifier": "penalties_saved",
+        "a": [],
+        "h": []
+      },
+      {
+        "identifier": "penalties_missed",
+        "a": [],
+        "h": []
+      },
+      {
+        "identifier": "yellow_cards",
+        "a": [
+          {
+            "value": 1,
+            "element": 311
+          },
+          {
+            "value": 1,
+            "element": 313
+          },
+          {
+            "value": 1,
+            "element": 325
+          }
+        ],
+        "h": [
+          {
+            "value": 1,
+            "element": 169
+          },
+          {
+            "value": 1,
+            "element": 183
+          },
+          {
+            "value": 1,
+            "element": 537
+          }
+        ]
+      },
+      {
+        "identifier": "red_cards",
+        "a": [],
+        "h": []
+      },
+      {
+        "identifier": "saves",
+        "a": [
+          {
+            "value": 1,
+            "element": 311
+          },
+          {
+            "value": 1,
+            "element": 315
+          }
+        ],
+        "h": [
+          {
+            "value": 2,
+            "element": 168
+          }
+        ]
+      },
+      {
+        "identifier": "own_goals",
+        "a": [],
+        "h": []
+      },
+      {
+        "identifier": "attacking_bonus",
+        "a": [
+          {
+            "value": 1,
+            "element": 309
+          },
+          {
+            "value": 1,
+            "element": 636
+          }
+        ],
+        "h": [
+          {
+            "value": 1,
+            "element": 150
+          }
+        ]
+      },
+      {
+        "identifier": "defending_bonus",
+        "a": [
+          {
+            "value": 2,
+            "element": 311
+          },
+          {
+            "value": 2,
+            "element": 313
+          }
+        ],
+        "h": [
+          {
+            "value": 2,
+            "element": 167
+          }
+        ]
+      },
+      {
+        "identifier": "winning_goals",
+        "a": [],
+        "h": [
+          {
+            "value": 1,
+            "element": 171
+          }
+        ]
+      },
+      {
+        "identifier": "shots_on_target",
+        "a": [
+          {
+            "value": 1,
+            "element": 267
+          },
+          {
+            "value": 1,
+            "element": 311
+          },
+          {
+            "value": 1,
+            "element": 322
+          },
+          {
+            "value": 1,
+            "element": 636
+          }
+        ],
+        "h": [
+          {
+            "value": 2,
+            "element": 637
+          },
+          {
+            "value": 1,
+            "element": 155
+          },
+          {
+            "value": 1,
+            "element": 171
+          },
+          {
+            "value": 1,
+            "element": 657
+          },
+          {
+            "value": 1,
+            "element": 681
+          }
+        ]
+      }
+    ]
   },
   {
     "code": 2654550,

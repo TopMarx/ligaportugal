@@ -114,7 +114,7 @@ fixture_id,fixture_opta_id,gameweek,team_h_id,team_h_opta_id,team_h_name,team_h_
 114,2654547,13,10,2847,Rio Ave FC,RAFC,3,5191,Casa Pia AC,CPAC,2,2,2026-12-06T15:30:00Z,False,True,,
 111,2654544,13,5,2273,Estoril Praia,EPF,14,371,Vitória SC,VSC,0,0,2026-12-06T18:00:00Z,False,True,,
 113,2654545,13,7,6644,FC Famalicão,FCF,18,3530,Académico,AVFC,3,1,2026-12-06T20:30:00Z,False,True,,
-109,2654541,13,16,3531,FC Alverca,ALV,9,3536,Moreirense FC,MFC,,,2026-12-07T20:15:00Z,False,False,,
+109,2654541,13,16,3531,FC Alverca,ALV,9,3536,Moreirense FC,MFC,4,2,2026-12-07T20:15:00Z,False,True,,
 118,2654550,14,18,3530,Académico,AVFC,1,5674,FC Arouca,FCA,,,2026-12-11T20:15:00Z,False,False,,
 121,2654552,14,5,2273,Estoril Praia,EPF,11,3084,Santa Clara,CDSC,,,2026-12-12T15:30:00Z,False,False,,
 124,2654554,14,17,740,Marítimo M.,CSM,10,2847,Rio Ave FC,RAFC,,,2026-12-12T18:00:00Z,False,False,,
