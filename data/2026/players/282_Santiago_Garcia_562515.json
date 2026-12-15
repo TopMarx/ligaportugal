@@ -782,7 +782,7 @@
       "attacking_bonus": 0,
       "defending_bonus": 0,
       "winning_goals": 0,
-      "key_passes": 0,
+      "key_passes": 1,
       "clearances_blocks_interceptions": 4,
       "recoveries": 5,
       "shots_on_target": 1,

@@ -123,7 +123,7 @@ fixture_id,fixture_opta_id,gameweek,team_h_id,team_h_opta_id,team_h_name,team_h_
 125,2654555,14,9,3536,Moreirense FC,MFC,7,6644,FC Famalicão,FCF,2,2,2026-12-13T15:30:00Z,False,True,,
 126,2654558,14,14,371,Vitória SC,VSC,16,3531,FC Alverca,ALV,2,1,2026-12-13T18:00:00Z,False,True,,
 122,2654556,14,15,201,FC Porto,FCP,6,17370,Estrela Amadora,CFEA,3,2,2026-12-13T20:30:00Z,False,True,,
-119,2654557,14,2,251,SL Benfica,SLB,12,372,SC Braga,SCB,,,2026-12-14T20:15:00Z,False,False,,
+119,2654557,14,2,251,SL Benfica,SLB,12,372,SC Braga,SCB,3,2,2026-12-14T20:15:00Z,False,True,,
 127,2654559,15,16,3531,FC Alverca,ALV,8,666,Gil Vicente FC,GVFC,,,2026-12-19T18:00:00Z,False,False,,
 128,2654561,15,1,5674,FC Arouca,FCA,3,5191,Casa Pia AC,CPAC,,,2026-12-19T20:30:00Z,False,False,,
 129,2654564,15,4,2003,CD Nacional,CDN,9,3536,Moreirense FC,MFC,,,2026-12-20T15:30:00Z,False,False,,
