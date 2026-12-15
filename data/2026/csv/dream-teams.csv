@@ -142,14 +142,25 @@ gw,13,8,37,220001,Jérémy Livolant,MID,10,False
 gw,13,9,479,546934,Gabri Martínez,MID,10,False
 gw,13,10,442,212690,Vangelis Pavlidis,FWD,16,True
 gw,13,11,241,509577,Georgios Koutsias,FWD,12,False
-season,,1,208,204838,Ignacio de Arruabarrena,GK,65,False
-season,,2,265,171771,Jan Kacper Bednarek,DEF,74,False
-season,,3,187,490862,José Fontán,DEF,72,False
+gw,14,1,653,563659,Kaique,GK,12,False
+gw,14,2,520,509111,Gonçalo Bernardo Inácio,DEF,12,False
+gw,14,3,630,435642,William Kokolo,DEF,9,False
+gw,14,4,524,473215,Maximiliano Araújo,DEF,9,False
+gw,14,5,59,588073,Francisco Adriano Baptista Gonçalves,DEF,8,False
+gw,14,6,544,473218,Rodrigo Zalazar,MID,18,True
+gw,14,7,93,233010,Jordan Holsgrove,MID,14,False
+gw,14,8,133,545193,Kevin Höög Jansson,MID,13,False
+gw,14,9,262,590186,Victor Mow Froholdt,MID,13,False
+gw,14,10,642,154296,João Palhinha,MID,11,False
+gw,14,11,657,553468,Dawda Camara,FWD,7,False
+season,,1,208,204838,Ignacio de Arruabarrena,GK,68,False
+season,,2,187,490862,José Fontán,DEF,76,False
+season,,3,265,171771,Jan Kacper Bednarek,DEF,74,False
 season,,4,431,550342,Samuel Dahl,DEF,72,False
-season,,5,269,440854,Jakub Kiwior,DEF,67,False
-season,,6,524,473215,Maximiliano Araújo,DEF,63,False
-season,,7,436,575216,Gianluca Prestianni,MID,104,False
-season,,8,264,514189,Gabriel Veiga Novas,MID,94,False
-season,,9,262,590186,Victor Mow Froholdt,MID,67,False
-season,,10,442,212690,Vangelis Pavlidis,FWD,120,True
-season,,11,536,432838,Luis Javier Suárez Charris,FWD,63,False
+season,,5,524,473215,Maximiliano Araújo,DEF,72,False
+season,,6,269,440854,Jakub Kiwior,DEF,68,False
+season,,7,436,575216,Gianluca Prestianni,MID,110,False
+season,,8,264,514189,Gabriel Veiga Novas,MID,98,False
+season,,9,262,590186,Victor Mow Froholdt,MID,80,False
+season,,10,546,561554,Sergi Altimira,MID,67,False
+season,,11,442,212690,Vangelis Pavlidis,FWD,124,True
