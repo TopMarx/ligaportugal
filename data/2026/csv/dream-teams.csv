@@ -153,14 +153,25 @@ gw,14,8,133,545193,Kevin Höög Jansson,MID,13,False
 gw,14,9,262,590186,Victor Mow Froholdt,MID,13,False
 gw,14,10,642,154296,João Palhinha,MID,11,False
 gw,14,11,657,553468,Dawda Camara,FWD,7,False
-season,,1,208,204838,Ignacio de Arruabarrena,GK,68,False
-season,,2,187,490862,José Fontán,DEF,76,False
+gw,15,1,299,220212,Lucas Alexandre Galdino de Azevedo,GK,7,False
+gw,15,2,316,588139,Álvaro Martínez Navarro,DEF,9,False
+gw,15,3,430,461266,Alexander Bah,DEF,8,False
+gw,15,4,307,614994,David Miguel Madeira Moreira,DEF,7,False
+gw,15,5,219,488049,Óscar Aranda,MID,18,True
+gw,15,6,542,577114,Luis Guilherme Lira dos Santos,MID,12,False
+gw,15,7,544,473218,Rodrigo Zalazar,MID,12,False
+gw,15,8,480,155476,Ricardo Jorge da Luz Horta,MID,10,False
+gw,15,9,37,220001,Jérémy Livolant,MID,9,False
+gw,15,10,442,212690,Vangelis Pavlidis,FWD,15,False
+gw,15,11,255,624878,Samu Aghehowa,FWD,11,False
+season,,1,208,204838,Ignacio de Arruabarrena,GK,72,False
+season,,2,187,490862,José Fontán,DEF,78,False
 season,,3,265,171771,Jan Kacper Bednarek,DEF,74,False
-season,,4,431,550342,Samuel Dahl,DEF,72,False
+season,,4,431,550342,Samuel Dahl,DEF,73,False
 season,,5,524,473215,Maximiliano Araújo,DEF,72,False
-season,,6,269,440854,Jakub Kiwior,DEF,68,False
-season,,7,436,575216,Gianluca Prestianni,MID,110,False
-season,,8,264,514189,Gabriel Veiga Novas,MID,98,False
-season,,9,262,590186,Victor Mow Froholdt,MID,80,False
-season,,10,546,561554,Sergi Altimira,MID,67,False
-season,,11,442,212690,Vangelis Pavlidis,FWD,124,True
+season,,6,436,575216,Gianluca Prestianni,MID,112,False
+season,,7,264,514189,Gabriel Veiga Novas,MID,104,False
+season,,8,262,590186,Victor Mow Froholdt,MID,81,False
+season,,9,544,473218,Rodrigo Zalazar,MID,72,False
+season,,10,442,212690,Vangelis Pavlidis,FWD,139,True
+season,,11,202,463055,Iván Martinez Gonzalvez,FWD,71,False

@@ -2,7 +2,7 @@
   "team_opta_id": 3084,
   "team_name": "Santa Clara",
   "season": 2026,
-  "generated_at": "2026-12-23T02:51:18.692244+00:00",
+  "generated_at": "2026-12-23T12:50:33.095112+00:00",
   "players": [
     {
       "player_id": 424,
@@ -535,6 +535,52 @@
           "value": 44,
           "transfers_balance": 0,
           "selected": 12,
+          "transfers_in": 0,
+          "transfers_out": 0
+        }
+      ]
+    },
+    {
+      "player_id": 703,
+      "opta_id": 576663,
+      "first_name": "Edgar",
+      "second_name": "Antunes",
+      "web_name": "Edgar Antunes",
+      "known_name": "",
+      "position": "DEF",
+      "history": [
+        {
+          "element": 703,
+          "fixture": 133,
+          "opponent_team": 14,
+          "total_points": 0,
+          "was_home": true,
+          "kickoff_time": "2026-12-20T20:30:00Z",
+          "team_h_score": 1,
+          "team_a_score": 1,
+          "round": 15,
+          "modified": false,
+          "minutes": 0,
+          "goals_scored": 0,
+          "assists": 0,
+          "clean_sheets": 0,
+          "goals_conceded": 0,
+          "penalties_saved": 0,
+          "penalties_missed": 0,
+          "yellow_cards": 0,
+          "red_cards": 0,
+          "saves": 0,
+          "own_goals": 0,
+          "attacking_bonus": 0,
+          "defending_bonus": 0,
+          "winning_goals": 0,
+          "key_passes": 0,
+          "clearances_blocks_interceptions": 0,
+          "recoveries": 0,
+          "shots_on_target": 0,
+          "value": 40,
+          "transfers_balance": 0,
+          "selected": 0,
           "transfers_in": 0,
           "transfers_out": 0
         }
