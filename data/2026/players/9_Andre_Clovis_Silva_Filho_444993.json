@@ -1,21 +1,6 @@
 {
   "fixtures": [
     {
-      "id": 134,
-      "code": 2654562,
-      "team_h": 12,
-      "team_h_score": null,
-      "team_a": 18,
-      "team_a_score": null,
-      "event": 15,
-      "finished": false,
-      "minutes": 0,
-      "provisional_start_time": false,
-      "kickoff_time": "2026-12-22T18:45:00Z",
-      "event_name": "Jornada 15",
-      "is_home": false
-    },
-    {
       "id": 142,
       "code": 2654572,
       "team_h": 9,
@@ -791,6 +776,41 @@
       "selected": 8293,
       "transfers_in": 167,
       "transfers_out": 257
+    },
+    {
+      "element": 9,
+      "fixture": 134,
+      "opponent_team": 12,
+      "total_points": 6,
+      "was_home": false,
+      "kickoff_time": "2026-12-22T18:45:00Z",
+      "team_h_score": 3,
+      "team_a_score": 2,
+      "round": 15,
+      "modified": false,
+      "minutes": 90,
+      "goals_scored": 1,
+      "assists": 0,
+      "clean_sheets": 0,
+      "goals_conceded": 3,
+      "penalties_saved": 0,
+      "penalties_missed": 0,
+      "yellow_cards": 0,
+      "red_cards": 0,
+      "saves": 0,
+      "own_goals": 0,
+      "attacking_bonus": 0,
+      "defending_bonus": 0,
+      "winning_goals": 0,
+      "key_passes": 0,
+      "clearances_blocks_interceptions": 1,
+      "recoveries": 0,
+      "shots_on_target": 1,
+      "value": 62,
+      "transfers_balance": -370,
+      "selected": 7911,
+      "transfers_in": 34,
+      "transfers_out": 404
     }
   ],
   "history_past": []

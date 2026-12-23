@@ -2,7 +2,7 @@
   "team_opta_id": 371,
   "team_name": "Vitória SC",
   "season": 2026,
-  "generated_at": "2026-12-22T02:46:48.663314+00:00",
+  "generated_at": "2026-12-23T02:51:18.692244+00:00",
   "players": [
     {
       "player_id": 560,
@@ -4071,7 +4071,7 @@
           "defending_bonus": 0,
           "winning_goals": 0,
           "key_passes": 1,
-          "clearances_blocks_interceptions": 6,
+          "clearances_blocks_interceptions": 5,
           "recoveries": 4,
           "shots_on_target": 0,
           "value": 45,
@@ -19346,7 +19346,7 @@
           "defending_bonus": 2,
           "winning_goals": 0,
           "key_passes": 2,
-          "clearances_blocks_interceptions": 8,
+          "clearances_blocks_interceptions": 9,
           "recoveries": 7,
           "shots_on_target": 0,
           "value": 49,
