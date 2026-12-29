@@ -1,38 +1,38 @@
 player_id,opta_id,first_name,second_name,web_name,known_name,team_id,team_opta_id,team_name,team_short_name,element_type,position,status,news,minutes,goals_scored,assists,clean_sheets,goals_conceded,own_goals,penalties_saved,penalties_missed,yellow_cards,red_cards,saves,attacking_bonus,defending_bonus,winning_goals,key_passes,clearances_blocks_interceptions,total_points,now_cost,selected_by_percent
 185,571752,Jakub,Vinarcík,Vinarcík,,1,5674,FC Arouca,FCA,1,GK,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,45,0.2
 186,429884,Nico,Mantl,Mantl,,1,5674,FC Arouca,FCA,1,GK,u,Transferido Definitivamente / Permanent Transfer,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,44,0.2
-187,490862,José,Fontán,Fontán,,1,5674,FC Arouca,FCA,2,DEF,a,,1326,2,0,7,13,0,0,0,4,0,0,1,14,0,8,149,78,59,33.6
+187,490862,José,Fontán,Fontán,,1,5674,FC Arouca,FCA,2,DEF,a,,1416,2,0,7,14,0,0,0,4,0,0,1,16,0,8,161,82,59,33.6
 188,614241,Matías,Rocha,Rocha,,1,5674,FC Arouca,FCA,2,DEF,u,Transferido Definitivamente / Permanent Transfer,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,45,0.1
 189,437745,Boris,Popovic,Popovic,,1,5674,FC Arouca,FCA,2,DEF,a,,113,0,0,1,0,0,0,0,0,0,0,0,2,0,0,13,9,42,0.2
-190,489087,Tiago Alexandre,de Sousa Esgaio,Tiago Esgaio,,1,5674,FC Arouca,FCA,2,DEF,a,,1238,0,1,8,11,0,0,0,1,0,0,2,2,0,11,86,62,52,8.6
+190,489087,Tiago Alexandre,de Sousa Esgaio,Tiago Esgaio,,1,5674,FC Arouca,FCA,2,DEF,a,,1238,0,1,8,11,0,0,0,1,0,0,2,2,0,11,86,62,52,8.5
 191,503783,Miguel,Puche,Puche,,1,5674,FC Arouca,FCA,3,MID,i,Lesão no Joelho / Knee Injury,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,48,0.0
-192,474841,Alfonso,Trezza,Trezza,,1,5674,FC Arouca,FCA,3,MID,a,,1153,1,2,7,11,0,0,0,1,0,0,4,0,0,14,38,50,58,3.7
-193,482684,Brian,Mansilla,Mansilla,,1,5674,FC Arouca,FCA,3,MID,a,,180,0,0,0,2,0,0,0,2,0,0,0,0,0,6,10,10,47,0.0
-194,535275,Taichi,Fukui,Fukui,,1,5674,FC Arouca,FCA,3,MID,a,,1259,1,0,7,12,0,0,0,1,0,0,7,10,1,24,78,60,58,10.1
-195,467005,Pablo,Gozálbez,Gozálbez,,1,5674,FC Arouca,FCA,3,MID,a,,449,0,1,2,6,0,0,0,3,0,0,2,0,0,7,12,19,48,0.1
+192,474841,Alfonso,Trezza,Trezza,,1,5674,FC Arouca,FCA,3,MID,a,,1228,2,2,7,12,0,0,0,1,0,0,4,0,0,15,38,57,58,3.7
+193,482684,Brian,Mansilla,Mansilla,,1,5674,FC Arouca,FCA,3,MID,a,,194,0,0,0,2,0,0,0,2,0,0,0,0,0,6,12,11,47,0.0
+194,535275,Taichi,Fukui,Fukui,,1,5674,FC Arouca,FCA,3,MID,a,,1349,1,0,7,13,0,0,0,1,0,0,7,10,1,25,84,62,58,10.1
+195,467005,Pablo,Gozálbez,Gozálbez,,1,5674,FC Arouca,FCA,3,MID,a,,475,0,1,2,6,0,0,0,4,0,0,2,0,0,7,15,19,48,0.1
 196,597081,Pedro,Carvalho Santos,Pedro Santos,,1,5674,FC Arouca,FCA,3,MID,d,Lesão Desconhecida / Unknown Injury,251,0,1,1,1,0,0,0,3,0,0,2,0,0,6,16,13,43,0.3
-197,650930,Dylan,Nandín,Nandín,,1,5674,FC Arouca,FCA,4,FWD,a,,286,2,0,0,5,0,0,0,3,0,0,0,0,0,1,7,20,47,0.9
+197,650930,Dylan,Nandín,Nandín,,1,5674,FC Arouca,FCA,4,FWD,a,,291,2,0,0,5,0,0,0,3,0,0,0,0,0,2,7,21,47,0.9
 198,493020,Arnau,Solà Mateu,Arnau Solà,,1,5674,FC Arouca,FCA,2,DEF,n,Emprestado / On Loan,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,43,0.0
-199,569675,Lee,Hyun-ju,Lee Hyun-ju,,1,5674,FC Arouca,FCA,3,MID,a,,427,0,1,4,2,0,0,0,2,0,0,0,0,0,4,9,21,48,2.1
-200,466464,Naïs,Djouahra,Naïs Djouahra,,1,5674,FC Arouca,FCA,3,MID,a,,1159,0,5,8,9,0,0,0,1,0,0,4,4,0,14,38,58,61,13.5
+199,569675,Lee,Hyun-ju,Lee Hyun-ju,,1,5674,FC Arouca,FCA,3,MID,a,,490,0,1,4,3,0,0,0,3,0,0,1,0,0,6,10,23,48,2.1
+200,466464,Naïs,Djouahra,Naïs Djouahra,,1,5674,FC Arouca,FCA,3,MID,a,,1234,0,5,8,10,0,0,0,1,0,0,4,4,0,15,40,60,61,13.5
 201,499634,Uladzislau,Marozau,Marozau,,1,5674,FC Arouca,FCA,4,FWD,u,Transferido Definitivamente / Permanent Transfer,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,45,0.3
-202,463055,Iván,Martinez Gonzalvez,Barbero,,1,5674,FC Arouca,FCA,4,FWD,a,,1075,8,1,9,9,0,0,0,3,0,0,2,0,3,6,18,71,58,15.4
+202,463055,Iván,Martinez Gonzalvez,Barbero,,1,5674,FC Arouca,FCA,4,FWD,a,,1159,8,2,9,10,0,0,0,3,0,0,2,0,3,7,22,77,58,15.4
 203,637702,Mateo,Flores Lozano,Mateo Flores,,1,5674,FC Arouca,FCA,3,MID,a,,460,0,0,2,6,0,0,0,0,0,0,0,0,0,2,18,19,43,0.1
-204,491008,Diogo,Pinheiro Monteiro,Diogo Monteiro,,1,5674,FC Arouca,FCA,2,DEF,a,,18,0,0,0,0,0,0,0,0,1,0,0,0,0,0,3,-2,39,0.5
-205,629448,Espen,van Ee,Espen van Ee,,1,5674,FC Arouca,FCA,3,MID,a,,1187,1,0,6,12,0,0,0,3,0,0,0,6,0,5,63,42,44,1.2
-206,613921,Romualdas,Jansonas,Jansonas,,1,5674,FC Arouca,FCA,4,FWD,n,Emprestado / On Loan,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,43,0.0
-207,199259,Javi,Sánchez,Javi Sánchez,,1,5674,FC Arouca,FCA,2,DEF,a,,1237,0,1,6,13,0,0,0,4,0,0,2,14,0,7,146,63,52,3.7
-208,204838,Ignacio,de Arruabarrena,De Arruabarrena,,1,5674,FC Arouca,FCA,1,GK,a,,1350,0,0,7,13,0,0,0,1,0,48,0,0,0,0,7,72,54,13.4
+204,491008,Diogo,Pinheiro Monteiro,Diogo Monteiro,,1,5674,FC Arouca,FCA,2,DEF,a,,23,0,0,0,0,0,0,0,0,1,0,0,0,0,0,3,-1,39,0.5
+205,629448,Espen,van Ee,Espen van Ee,,1,5674,FC Arouca,FCA,3,MID,a,,1277,1,0,6,13,0,0,0,3,0,0,0,8,0,6,72,46,44,1.2
+206,613921,Romualdas,Jansonas,Jansonas,,1,5674,FC Arouca,FCA,4,FWD,n,Emprestado / On Loan,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,43,0.1
+207,199259,Javi,Sánchez,Javi Sánchez,,1,5674,FC Arouca,FCA,2,DEF,a,,1327,0,1,6,14,0,0,0,4,0,0,2,14,0,7,150,65,52,3.7
+208,204838,Ignacio,de Arruabarrena,De Arruabarrena,,1,5674,FC Arouca,FCA,1,GK,a,,1440,0,0,7,14,0,0,0,1,0,50,0,0,0,0,9,75,54,13.5
 209,555914,Fally,Mayulu,Mayulu,,1,5674,FC Arouca,FCA,4,FWD,a,,22,0,0,0,0,0,0,0,1,0,0,0,0,0,0,2,3,43,0.9
 210,732655,Bruno,Gomes Duarte,Bruno,,1,5674,FC Arouca,FCA,4,FWD,u,Transferido Definitivamente / Permanent Transfer,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,44,0.1
 211,701326,Si-Hoo,Park,Si-Hoo Park,,1,5674,FC Arouca,FCA,3,MID,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,47,0.0
 212,742776,Martim,Silva Duarte,Martim Duarte,,1,5674,FC Arouca,FCA,1,GK,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,39,0.8
-565,431677,Orest,Zinoviyovych Lebedenko,Lebedenko,,1,5674,FC Arouca,FCA,2,DEF,a,,1258,0,2,6,12,0,0,0,2,0,0,0,8,0,6,115,61,48,4.8
+565,431677,Orest,Zinoviyovych Lebedenko,Lebedenko,,1,5674,FC Arouca,FCA,2,DEF,a,,1348,0,2,6,13,0,0,0,2,0,0,1,10,0,8,128,66,48,4.8
 589,601464,Mario,Climent,Climent,,1,5674,FC Arouca,FCA,2,DEF,a,,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,1,43,0.0
 617,747956,Francisco,Pereira da Costa,Costinha,Costinha,1,5674,FC Arouca,FCA,4,FWD,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,45,0.1
 618,747948,Diogo,Gonçalves Ferro,Diogo Ferro,Ferro,1,5674,FC Arouca,FCA,2,DEF,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,40,0.1
-682,553746,Leo,Shahar,Leo Shahar,,1,5674,FC Arouca,FCA,2,DEF,a,,108,0,0,0,2,0,0,0,0,0,0,1,0,0,3,8,4,44,0.0
-683,581844,Gabriel,Rukavina,Rukavina,,1,5674,FC Arouca,FCA,3,MID,a,,225,0,0,0,4,0,0,0,1,1,0,1,0,0,3,3,6,50,0.0
+682,553746,Leo,Shahar,Leo Shahar,,1,5674,FC Arouca,FCA,2,DEF,a,,192,0,0,0,3,0,0,0,1,0,0,1,0,0,4,13,5,44,0.0
+683,581844,Gabriel,Rukavina,Rukavina,,1,5674,FC Arouca,FCA,3,MID,a,,239,0,0,0,4,0,0,0,1,1,0,1,0,0,4,3,7,50,0.0
 693,753013,Mamadu,Balde,Mamadu Baldé,,1,5674,FC Arouca,FCA,3,MID,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,45,0.0
 428,465900,Anatolii,Trubin,Trubin,,2,251,SL Benfica,SLB,1,GK,a,,360,0,0,2,4,0,0,0,0,0,8,0,0,0,0,3,16,58,2.1
 429,465186,Samuel,Jumpe Soares,Samuel Soares,,2,251,SL Benfica,SLB,1,GK,a,,990,0,0,5,10,0,0,0,0,0,19,0,0,0,0,6,46,53,4.8
@@ -42,7 +42,7 @@ player_id,opta_id,first_name,second_name,web_name,known_name,team_id,team_opta_i
 433,483067,António João,Pereira de Albuquerque Tavares da Silva,António Silva,,2,251,SL Benfica,SLB,2,DEF,u,Transferido Definitivamente / Permanent Transfer,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,60,0.2
 434,465192,Tomás,Lemos Araújo,Tomás Araújo,,2,251,SL Benfica,SLB,2,DEF,a,,1193,0,1,6,11,0,0,0,5,0,0,0,0,0,3,66,46,59,14.1
 435,489853,Andreas,Schjelderup,Schjelderup,,2,251,SL Benfica,SLB,3,MID,a,,765,2,6,4,6,0,0,0,0,0,0,11,0,0,31,11,67,102,6.6
-436,575216,Gianluca,Prestianni,Prestianni,,2,251,SL Benfica,SLB,3,MID,a,,1258,8,6,8,12,0,0,0,2,0,0,11,0,2,32,32,112,89,62.6
+436,575216,Gianluca,Prestianni,Prestianni,,2,251,SL Benfica,SLB,3,MID,a,,1258,8,6,8,12,0,0,0,2,0,0,11,0,2,32,32,112,89,62.5
 437,153680,Armindo,Tué Na Bangna,Bruma,,2,251,SL Benfica,SLB,3,MID,u,Transferido Definitivamente / Permanent Transfer,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,70,0.3
 438,134103,Fredrik,Aursnes,Aursnes,,2,251,SL Benfica,SLB,3,MID,a,,557,1,2,1,8,0,0,0,1,0,0,1,0,0,5,26,27,74,3.3
 439,447281,Leandro,Barreiro,Barreiro,,2,251,SL Benfica,SLB,3,MID,i,Lesão Desconhecida / Unknown Injury,543,2,1,4,4,0,0,0,1,0,0,1,0,1,4,18,33,63,4.4
@@ -61,7 +61,7 @@ player_id,opta_id,first_name,second_name,web_name,known_name,team_id,team_opta_i
 453,669909,Gonçalo,da Silva Sobral,Gonçalo Sobral,,2,251,SL Benfica,SLB,1,GK,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,45,0.0
 454,550245,Rafael Filipe,Gonçalves Soares Luís,Rafael Luís,,2,251,SL Benfica,SLB,3,MID,u,Transferido Definitivamente / Permanent Transfer,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,45,0.0
 455,515168,Franjo,Ivanović,Ivanović,,2,251,SL Benfica,SLB,4,FWD,n,Emprestado / On Loan,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,89,0.3
-456,219002,Dodi,Lukébakio,Lukébakio,,2,251,SL Benfica,SLB,3,MID,a,,279,0,1,1,3,0,0,0,0,0,0,1,0,0,5,6,18,84,0.1
+456,219002,Dodi,Lukébakio,Lukébakio,,2,251,SL Benfica,SLB,3,MID,a,,279,0,1,1,3,0,0,0,0,0,0,1,0,0,5,6,18,84,0.2
 457,465911,Heorhii,Sudakov,Sudakov,,2,251,SL Benfica,SLB,3,MID,a,,654,2,1,5,6,0,0,0,2,0,0,8,0,0,22,20,44,88,0.4
 458,148515,Rafael Alexandre,Fernandes Ferreira da Silva,Rafa Silva,,2,251,SL Benfica,SLB,3,MID,a,,749,2,2,4,9,0,0,0,0,0,0,2,0,0,14,19,44,97,4.9
 459,648046,Daniel Armando,Fonseca da Silva Banjaqui,Banjaqui,,2,251,SL Benfica,SLB,2,DEF,a,,176,0,0,1,1,0,0,0,0,0,0,0,0,0,0,4,9,51,0.2
@@ -83,7 +83,7 @@ player_id,opta_id,first_name,second_name,web_name,known_name,team_id,team_opta_i
 659,490106,Souffian,El Karouani,El Karouani,,2,251,SL Benfica,SLB,2,DEF,a,,17,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,2,57,0.1
 28,218495,Patrick,Sequeira,Sequeira,,3,5191,Casa Pia AC,CPAC,1,GK,a,,630,0,0,1,8,0,1,0,1,0,30,0,0,0,0,9,33,43,3.7
 29,183488,Daniel,Grilo Azevedo,Daniel Azevedo,,3,5191,Casa Pia AC,CPAC,1,GK,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,40,0.2
-30,21081,Ricardo Jorge,Cecília Batista,Ricardo Batista,,3,5191,Casa Pia AC,CPAC,1,GK,n,Emprestado / On Loan,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,39,1.2
+30,21081,Ricardo Jorge,Cecília Batista,Ricardo Batista,,3,5191,Casa Pia AC,CPAC,1,GK,n,Emprestado / On Loan,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,39,1.1
 31,84719,André,Geraldes de Barros,André Geraldes,,3,5191,Casa Pia AC,CPAC,2,DEF,a,,1340,0,0,2,25,0,0,0,4,0,0,0,2,0,4,89,28,44,0.5
 32,438311,João Pedro,Goulart Silva,João Goulart,,3,5191,Casa Pia AC,CPAC,2,DEF,a,,599,0,0,0,16,0,0,0,0,0,0,0,6,0,1,68,17,43,0.5
 33,650317,Domingos José Gabriel,Bandeira,Khaly,,3,5191,Casa Pia AC,CPAC,2,DEF,a,,867,0,0,2,12,0,0,0,2,2,0,0,14,0,0,125,33,43,0.2
@@ -119,40 +119,40 @@ player_id,opta_id,first_name,second_name,web_name,known_name,team_id,team_opta_i
 654,557668,Evans,Maurin,Evans Maurin,,3,5191,Casa Pia AC,CPAC,4,FWD,a,,63,0,0,0,4,0,0,0,0,0,0,0,0,0,0,1,4,45,0.0
 669,586223,Mohamed,Salah,Salah,,3,5191,Casa Pia AC,CPAC,3,MID,a,,661,1,2,3,9,0,0,0,0,0,0,2,0,0,8,23,34,50,0.1
 672,544123,Felipe,Florêncio da Silva,Felipe Silva,Felipe Silva,3,5191,Casa Pia AC,CPAC,2,DEF,a,,36,0,0,0,1,0,0,0,0,0,0,0,0,0,0,3,1,40,0.0
-59,588073,Francisco Adriano,Baptista Gonçalves,Francisco Gonçalves,,4,2003,CD Nacional,CDN,2,DEF,a,,990,0,1,3,19,0,0,0,2,0,0,1,6,0,5,86,35,40,1.5
+59,588073,Francisco Adriano,Baptista Gonçalves,Francisco Gonçalves,,4,2003,CD Nacional,CDN,2,DEF,a,,1080,0,1,3,22,0,0,0,2,0,0,1,6,0,5,89,36,40,1.5
 60,227204,Ivanildo Jorge,Mendes Fernandes,Ivanildo Fernandes,,4,2003,CD Nacional,CDN,2,DEF,a,,45,0,0,0,1,0,0,0,0,0,0,0,0,0,0,6,1,38,0.5
-61,497919,José Manuel,Mendes Gomes,José Gomes,,4,2003,CD Nacional,CDN,2,DEF,a,,121,0,1,0,4,0,0,0,0,0,0,1,0,0,2,15,6,47,0.3
+61,497919,José Manuel,Mendes Gomes,José Gomes,,4,2003,CD Nacional,CDN,2,DEF,a,,193,0,1,0,7,0,0,0,0,0,0,1,0,0,2,16,7,47,0.3
 62,200908,Leonardo,Rodrigues dos Santos,Léo Santos,,4,2003,CD Nacional,CDN,2,DEF,d,Lesão Desconhecida / Unknown Injury,405,1,1,1,7,0,0,0,0,0,0,1,4,0,5,37,25,42,11.7
 63,444193,Ulisses Wilson,Jeronymo Rocha,Ulisses,,4,2003,CD Nacional,CDN,2,DEF,a,,5,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,39,0.2
-64,535544,José Vítor,Lima Cardoso,Zé Vítor,,4,2003,CD Nacional,CDN,2,DEF,a,,1305,1,0,4,24,0,0,0,4,0,0,1,20,1,4,159,61,50,12.9
-65,531319,Chiheb,Labidi,Labidi,,4,2003,CD Nacional,CDN,3,MID,a,,779,0,1,3,12,0,0,0,1,0,0,1,4,0,8,54,31,49,0.0
-66,504661,Matheus,dos Santos Dias,Matheus Dias,,4,2003,CD Nacional,CDN,3,MID,a,,1149,0,0,4,21,1,0,0,4,1,0,0,12,0,3,112,34,43,2.4
+64,535544,José Vítor,Lima Cardoso,Zé Vítor,,4,2003,CD Nacional,CDN,2,DEF,a,,1395,1,0,4,27,0,0,0,4,0,0,1,22,1,4,176,64,50,12.9
+65,531319,Chiheb,Labidi,Labidi,,4,2003,CD Nacional,CDN,3,MID,a,,845,0,1,3,15,0,0,0,1,0,0,2,4,0,10,59,34,49,0.0
+66,504661,Matheus,dos Santos Dias,Matheus Dias,,4,2003,CD Nacional,CDN,3,MID,a,,1239,0,1,4,24,1,0,0,4,1,0,0,14,0,3,124,41,43,2.4
 67,630814,Kevyn Vinícius,Medeiros de Freitas,Kevyn Vinícius,,4,2003,CD Nacional,CDN,1,GK,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,39,0.5
 68,536858,Alan Herminio,Nuñez Duarte,Alan Nuñez,,4,2003,CD Nacional,CDN,2,DEF,u,Transferido Definitivamente / Permanent Transfer,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,45,0.1
-69,222630,Filipe Miguel,Barros Soares,Filipe Soares,,4,2003,CD Nacional,CDN,3,MID,a,,248,0,0,1,1,0,0,0,2,0,0,1,2,0,4,12,8,42,0.1
-70,700208,Deivison,Souza Brito,Deivison,,4,2003,CD Nacional,CDN,3,MID,a,,394,0,0,1,6,0,0,0,1,0,0,0,4,0,1,42,16,44,0.0
+69,222630,Filipe Miguel,Barros Soares,Filipe Soares,,4,2003,CD Nacional,CDN,3,MID,a,,271,0,0,1,1,0,0,0,2,0,0,1,2,0,5,12,9,42,0.1
+70,700208,Deivison,Souza Brito,Deivison,,4,2003,CD Nacional,CDN,3,MID,a,,484,0,0,1,9,0,0,0,1,0,0,0,6,0,2,52,20,44,0.0
 71,646245,Mootaz,Nourani,Mootaz Nourani,,4,2003,CD Nacional,CDN,3,MID,u,Transferido Definitivamente / Permanent Transfer,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,45,0.0
 72,588071,Martim Gustavo,Silva Watts Rodrigues,Martim Watts,,4,2003,CD Nacional,CDN,3,MID,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,45,0.0
 73,631976,Pablo Ruan,Messias Cardozo,Pablo Ruan,,4,2003,CD Nacional,CDN,3,MID,a,,671,1,2,2,14,0,0,0,0,0,0,0,0,0,5,17,34,43,1.5
 74,246719,Jesús Andrés,Ramírez Díaz,Chucho Ramírez,,4,2003,CD Nacional,CDN,4,FWD,u,Transferido Definitivamente / Permanent Transfer,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,70,2.6
-75,437803,Miguel,Baeza,Baeza,,4,2003,CD Nacional,CDN,3,MID,a,,1022,2,1,4,21,0,0,0,2,0,0,5,0,1,16,24,47,50,0.6
+75,437803,Miguel,Baeza,Baeza,,4,2003,CD Nacional,CDN,3,MID,a,,1088,2,1,4,24,0,0,0,2,0,0,5,0,1,17,24,49,50,0.6
 76,588161,Joel Filipe,Organista da Silva,Joel Silva,,4,2003,CD Nacional,CDN,3,MID,a,,71,0,0,0,2,0,0,0,0,0,0,0,0,0,0,3,4,43,0.0
-77,218440,Igor Matheus,Liziero Pereira,Liziero,,4,2003,CD Nacional,CDN,3,MID,a,,380,1,1,1,7,0,0,0,1,0,0,0,2,0,3,21,21,48,2.5
+77,218440,Igor Matheus,Liziero Pereira,Liziero,,4,2003,CD Nacional,CDN,3,MID,a,,403,1,1,1,7,0,0,0,1,0,0,0,2,0,3,22,22,48,2.5
 78,568180,Daniel,de Melo Araujo Júnior,Daniel Júnior,,4,2003,CD Nacional,CDN,3,MID,a,,520,0,1,1,11,0,0,0,1,0,0,2,0,0,8,13,21,44,0.5
 79,572741,Daniel,de la Cruz,Daniel de la Cruz,,4,2003,CD Nacional,CDN,2,DEF,a,,142,0,0,0,5,0,0,0,0,0,0,0,0,0,1,8,4,43,0.0
-80,633269,Renato,Marin,Marin,,4,2003,CD Nacional,CDN,1,GK,a,,1350,0,0,4,25,0,1,0,1,0,55,0,0,0,1,18,65,46,6.2
+80,633269,Renato,Marin,Marin,,4,2003,CD Nacional,CDN,1,GK,a,,1440,0,0,4,28,0,1,0,1,0,56,0,0,0,1,21,66,46,6.2
 81,486583,João Pedro,Oliveira Gonçalves,João Gonçalves,,4,2003,CD Nacional,CDN,1,GK,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,44,0.1
 82,585587,Danel,Dongmo,Dongmo,,4,2003,CD Nacional,CDN,3,MID,a,,137,0,0,0,3,0,0,0,1,0,0,0,2,0,0,16,6,44,0.0
 83,511955,Stavros,Gavriel,Stavros Gavriel,,4,2003,CD Nacional,CDN,3,MID,a,,547,0,0,1,9,0,0,0,2,0,0,1,0,0,5,17,19,50,0.0
 84,653705,Mateus José,Iseppe,Mateus Iseppe,,4,2003,CD Nacional,CDN,3,MID,a,,10,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,42,0.1
-85,559027,Markus Gustav,Jensen,Markus Jensen,,4,2003,CD Nacional,CDN,3,MID,a,,890,2,1,5,15,0,0,0,1,0,0,2,0,2,7,43,45,47,0.3
-86,438539,Wesley David,de Oliveira Andrade,Wesley Gasolina,,4,2003,CD Nacional,CDN,2,DEF,a,,550,1,0,1,11,0,0,0,1,0,0,1,0,0,4,34,21,49,0.4
+85,559027,Markus Gustav,Jensen,Markus Jensen,,4,2003,CD Nacional,CDN,3,MID,a,,946,2,1,5,18,0,0,0,1,0,0,2,0,2,7,45,46,47,0.3
+86,438539,Wesley David,de Oliveira Andrade,Wesley Gasolina,,4,2003,CD Nacional,CDN,2,DEF,a,,583,1,0,1,11,0,0,0,1,0,0,1,0,0,4,36,22,49,0.4
 606,608967,Fernando,Nava,Fernando Nava,,4,2003,CD Nacional,CDN,3,MID,a,,34,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,2,45,0.0
 609,488161,Matchoi Bobó,Djaló,Matchoi Djaló,Matchoi Djaló,4,2003,CD Nacional,CDN,3,MID,a,,447,2,0,0,12,0,0,0,2,0,0,3,0,1,9,12,27,50,0.0
-610,588797,Allen,Obando,Allen Obando,,4,2003,CD Nacional,CDN,4,FWD,a,,292,1,1,0,7,0,0,0,0,0,0,0,0,0,2,6,20,45,0.3
-630,435642,William,Kokolo,Kokolo,,4,2003,CD Nacional,CDN,2,DEF,a,,979,0,2,3,17,0,0,0,4,0,0,2,0,0,9,52,32,45,0.0
-655,449733,Min-Kyu,Song,Min-kyu Song,Song Min-Kyu,4,2003,CD Nacional,CDN,3,MID,a,,685,1,1,4,11,0,0,0,0,0,0,7,0,0,15,16,38,45,0.2
-671,650313,Abdel,Njoya,Kader,,4,2003,CD Nacional,CDN,4,FWD,a,,606,2,0,4,9,0,0,0,1,0,0,0,0,0,1,8,24,50,0.1
+610,588797,Allen,Obando,Allen Obando,,4,2003,CD Nacional,CDN,4,FWD,a,,325,1,1,0,7,0,0,0,0,0,0,0,0,0,2,7,21,45,0.3
+630,435642,William,Kokolo,Kokolo,,4,2003,CD Nacional,CDN,2,DEF,a,,996,0,2,3,17,0,0,0,4,0,0,2,0,0,9,54,33,45,0.0
+655,449733,Min-Kyu,Song,Min-kyu Song,Song Min-Kyu,4,2003,CD Nacional,CDN,3,MID,a,,775,1,1,4,14,0,0,0,1,0,0,7,0,0,15,17,39,45,0.2
+671,650313,Abdel,Njoya,Kader,,4,2003,CD Nacional,CDN,4,FWD,a,,662,3,0,4,12,0,0,0,1,0,0,0,0,0,1,11,29,50,0.1
 87,78315,Joel,Robles,Robles,,5,2273,Estoril Praia,EPF,1,GK,a,,810,0,0,1,15,0,0,0,0,0,19,0,0,0,0,16,23,48,1.9
 88,459633,Felix,Bacher,Bacher,,5,2273,Estoril Praia,EPF,2,DEF,u,Transferido Definitivamente / Permanent Transfer,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,50,0.1
 89,247630,Gonçalo,Faria Costa,Gonçalo Costa,,5,2273,Estoril Praia,EPF,2,DEF,n,Emprestado / On Loan,15,0,0,0,1,0,0,0,0,0,0,0,0,0,0,3,1,49,0.1
@@ -201,14 +201,14 @@ player_id,opta_id,first_name,second_name,web_name,known_name,team_id,team_opta_i
 123,492356,Luan,Patrick Wiedthauper,Luan Patrick,,6,17370,Estrela Amadora,CFEA,2,DEF,a,,1349,0,0,1,29,1,0,0,4,0,0,0,12,0,3,129,29,43,1.3
 124,487143,Atanas,Atanasov Chernev,Atanas Chernev,,6,17370,Estrela Amadora,CFEA,2,DEF,a,,5,0,0,0,1,0,0,0,0,0,0,0,0,0,0,2,1,38,0.9
 125,609031,Robson Lucas,Oliveira Botelho,Robinho,,6,17370,Estrela Amadora,CFEA,3,MID,d,,216,0,1,0,5,0,0,0,1,0,0,0,0,0,2,6,9,43,0.2
-126,516038,Abraham,Ayomide Marcus,Abraham Marcus,,6,17370,Estrela Amadora,CFEA,3,MID,d,Lesão Desconhecida / Unknown Injury,1026,4,1,0,23,0,0,0,1,0,0,7,2,0,15,24,58,59,10.5
+126,516038,Abraham,Ayomide Marcus,Abraham Marcus,,6,17370,Estrela Amadora,CFEA,3,MID,d,Lesão Desconhecida / Unknown Injury,1026,4,1,0,23,0,0,0,1,0,0,7,2,0,15,24,58,59,10.4
 127,704008,João Moisés,Gastão,João Gastão,,6,17370,Estrela Amadora,CFEA,3,MID,u,Emprestado / On Loan,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,50,0.0
 128,439789,Ianis,Stoica,Ianis Stoica,,6,17370,Estrela Amadora,CFEA,3,MID,a,,1128,5,2,1,24,0,0,1,0,0,0,2,0,1,12,36,66,58,9.7
 129,672227,Emerson,Pedro Vanga,Emerson Vanga,,6,17370,Estrela Amadora,CFEA,3,MID,a,,65,0,0,0,1,0,0,0,1,0,0,0,0,0,1,1,2,45,0.0
 130,684374,Alisson,Souza de Jesus,Alisson Souza,,6,17370,Estrela Amadora,CFEA,4,FWD,a,,295,0,1,1,8,0,0,0,3,0,0,0,0,0,1,10,13,44,0.6
 131,484324,Leandro,Antonetti,Leandro Antonetti,,6,17370,Estrela Amadora,CFEA,4,FWD,a,,1413,6,2,1,29,0,0,0,2,0,0,1,0,1,9,38,64,47,21.6
 132,660579,João Paulo,Meneses do Vale,João Vale,,6,17370,Estrela Amadora,CFEA,2,DEF,u,Transferido Definitivamente / Permanent Transfer,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,40,0.0
-133,545193,Kevin,Höög Jansson,Höög Jansson,,6,17370,Estrela Amadora,CFEA,3,MID,a,,663,1,3,1,13,0,0,0,0,0,0,2,6,0,4,66,41,43,0.6
+133,545193,Kevin,Höög Jansson,Höög Jansson,,6,17370,Estrela Amadora,CFEA,3,MID,a,,663,1,3,1,13,0,0,0,0,0,0,2,6,0,4,66,41,43,0.7
 134,570045,Chilohem,Onuoha,Onuoha,,6,17370,Estrela Amadora,CFEA,4,FWD,n,Emprestado / On Loan,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,44,0.1
 135,577061,Tom,Moustier,Moustier,,6,17370,Estrela Amadora,CFEA,3,MID,a,,181,0,0,0,7,0,0,0,1,0,0,0,0,0,1,15,8,45,0.0
 136,720756,Eddy,Doué,Doué,,6,17370,Estrela Amadora,CFEA,3,MID,s,Acumulação de Amarelos / Yellow Card Accumulation,752,0,3,0,15,0,0,0,5,0,0,3,2,0,10,41,29,43,2.0
@@ -239,7 +239,7 @@ player_id,opta_id,first_name,second_name,web_name,known_name,team_id,team_opta_i
 218,493741,Rodrigo,Pinheiro Ferreira,Rodrigo Pinheiro,,7,6644,FC Famalicão,FCF,2,DEF,a,,1231,0,4,3,25,0,0,0,3,1,0,2,2,0,9,97,40,53,13.8
 219,488049,Óscar,Aranda,Aranda,,7,6644,FC Famalicão,FCF,3,MID,a,,436,5,1,1,12,0,0,0,2,0,0,1,0,0,7,9,48,63,1.5
 220,219230,Gil,Bastião Dias,Gil Dias,,7,6644,FC Famalicão,FCF,3,MID,a,,721,0,3,3,18,0,0,0,1,0,0,3,2,0,13,34,37,62,3.3
-221,532393,Marcos Vinicios,Lopes Moura,Sorriso,,7,6644,FC Famalicão,FCF,3,MID,a,,982,2,2,4,13,0,0,0,2,0,0,3,2,0,11,45,53,69,10.8
+221,532393,Marcos Vinicios,Lopes Moura,Sorriso,,7,6644,FC Famalicão,FCF,3,MID,a,,982,2,2,4,13,0,0,0,2,0,0,3,2,0,11,45,53,69,10.7
 222,222685,Tom,van de Looi,van de Looi,,7,6644,FC Famalicão,FCF,3,MID,a,,917,0,0,2,20,0,0,0,1,0,0,3,2,0,9,52,27,48,0.9
 223,629743,Mathias,De Amorim,De Amorim,,7,6644,FC Famalicão,FCF,3,MID,a,,1145,0,5,4,22,0,0,0,3,0,0,5,4,0,16,53,51,53,10.8
 224,612839,Renan Cunha,Macedo Santana,Renan Santana,,7,6644,FC Famalicão,FCF,2,DEF,u,Transferido Definitivamente / Permanent Transfer,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,40,0.1
@@ -264,35 +264,35 @@ player_id,opta_id,first_name,second_name,web_name,known_name,team_id,team_opta_i
 664,625881,Patricio,Salas,Patricio Salas,,7,6644,FC Famalicão,FCF,4,FWD,a,,92,0,0,0,3,0,0,0,0,0,0,0,0,0,2,6,5,49,0.0
 700,669921,Juvenal Augusto,Gomes Correia,Juvenal Correia,,7,6644,FC Famalicão,FCF,2,DEF,a,,14,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,1,40,0.0
 278,531002,Marvin,Elimbi,Elimbi,,8,666,Gil Vicente FC,GVFC,2,DEF,d,Lesão Desconhecida / Unknown Injury,801,0,0,4,6,0,0,0,2,1,0,0,4,0,0,63,32,48,3.1
-279,83126,Jonathan,Buatu Mananga,Jonathan Buatu,,8,666,Gil Vicente FC,GVFC,2,DEF,a,,1350,0,0,6,14,0,0,0,2,0,0,0,6,0,0,122,55,50,12.0
+279,83126,Jonathan,Buatu Mananga,Jonathan Buatu,,8,666,Gil Vicente FC,GVFC,2,DEF,a,,1440,0,0,6,15,0,0,0,2,0,0,0,6,0,0,130,57,50,12.0
 280,488387,Facundo,Cáseres,Cáseres,,8,666,Gil Vicente FC,GVFC,3,MID,u,Transferido Definitivamente / Permanent Transfer,182,0,0,2,0,0,0,0,2,0,0,1,0,0,4,3,6,50,0.3
-281,667110,Mohamed,Bamba,Bamba,,8,666,Gil Vicente FC,GVFC,3,MID,a,,19,0,0,0,2,0,0,0,0,0,0,0,0,0,0,2,1,43,0.1
-282,562515,Santiago,García,Santi García,,8,666,Gil Vicente FC,GVFC,3,MID,a,,1090,1,0,5,12,0,0,0,2,0,0,6,2,0,20,41,41,52,7.1
+281,667110,Mohamed,Bamba,Bamba,,8,666,Gil Vicente FC,GVFC,3,MID,a,,30,0,0,0,2,0,0,0,0,0,0,0,0,0,0,3,2,43,0.1
+282,562515,Santiago,García,Santi García,,8,666,Gil Vicente FC,GVFC,3,MID,a,,1180,1,0,5,13,0,0,0,2,0,0,6,2,0,21,45,43,52,7.1
 283,664493,Guilherme Beleza,Braga Figueiredo,Gui Beleza,,8,666,Gil Vicente FC,GVFC,3,MID,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,44,0.0
 284,594386,Carlos Eduardo,Borges Parente,Carlos Eduardo,,8,666,Gil Vicente FC,GVFC,4,FWD,n,Emprestado / On Loan,106,0,0,1,0,0,0,0,0,0,0,0,0,0,0,4,3,48,0.4
 285,464213,Sergio,Bermejo,Bermejo,,8,666,Gil Vicente FC,GVFC,3,MID,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,48,0.0
 286,493360,Tidjany,Touré,Touré,,8,666,Gil Vicente FC,GVFC,3,MID,a,,200,0,0,1,2,0,0,0,0,0,0,0,0,0,4,8,12,47,0.0
 287,551097,Antonio,Espigares Morillas,Antonio Espigares,,8,666,Gil Vicente FC,GVFC,2,DEF,a,,396,0,0,0,9,1,0,0,0,0,0,0,2,0,2,32,9,44,0.1
 288,543246,Martín,Fernández Benítez,Martín Fernández,,8,666,Gil Vicente FC,GVFC,3,MID,a,,68,0,0,1,1,0,0,0,0,0,0,0,0,0,1,0,5,48,0.1
-289,546409,José Carlos,Natário Ferreira,Zé Carlos,,8,666,Gil Vicente FC,GVFC,3,MID,a,,519,0,0,1,7,0,0,0,1,0,0,2,2,0,5,52,20,44,0.6
+289,546409,José Carlos,Natário Ferreira,Zé Carlos,,8,666,Gil Vicente FC,GVFC,3,MID,a,,588,0,0,1,8,0,0,0,1,0,0,2,2,0,6,57,22,44,0.6
 290,548952,André,Picornell,André Picornell,,8,666,Gil Vicente FC,GVFC,1,GK,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,39,0.3
-291,569693,Gil,Pinto Martins,Gil Martins,,8,666,Gil Vicente FC,GVFC,3,MID,a,,1013,1,2,6,11,0,0,0,1,0,0,3,4,1,10,35,50,45,5.2
-292,700306,Agustín,Moreira,Agustín Moreira,,8,666,Gil Vicente FC,GVFC,3,MID,a,,135,0,0,1,1,0,0,0,0,0,0,0,0,0,1,5,7,47,0.0
+291,569693,Gil,Pinto Martins,Gil Martins,,8,666,Gil Vicente FC,GVFC,3,MID,a,,1046,1,2,6,11,0,0,0,1,0,0,3,4,1,10,36,51,45,5.2
+292,700306,Agustín,Moreira,Agustín Moreira,,8,666,Gil Vicente FC,GVFC,3,MID,a,,213,0,0,1,2,0,0,0,0,0,0,0,0,0,2,8,9,47,0.0
 293,704967,Gonçalo,Maia Pereira,Gonçalo Maia,,8,666,Gil Vicente FC,GVFC,3,MID,a,,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,43,0.0
-294,181442,Murilo,de Souza Costa,Murilo,,8,666,Gil Vicente FC,GVFC,3,MID,a,,1099,3,4,4,13,0,0,1,0,0,0,9,0,2,25,19,69,67,11.4
+294,181442,Murilo,de Souza Costa,Murilo,,8,666,Gil Vicente FC,GVFC,3,MID,a,,1168,3,4,4,14,0,0,1,0,0,0,9,0,2,26,20,71,67,11.5
 295,560257,Arthur,Tchaptchet,Arthur Tchaptchet,,8,666,Gil Vicente FC,GVFC,2,DEF,i,Lesão Desconhecida / Unknown Injury,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,38,0.1
-296,508581,Joelson Augusto,Mendes Mango Fernandes,Joelson Fernandes,,8,666,Gil Vicente FC,GVFC,3,MID,a,,407,0,1,2,2,0,0,0,0,0,0,2,0,0,8,11,21,52,0.8
+296,508581,Joelson Augusto,Mendes Mango Fernandes,Joelson Fernandes,,8,666,Gil Vicente FC,GVFC,3,MID,a,,427,0,1,2,2,0,0,0,0,0,0,2,0,0,9,11,22,52,0.8
 297,616447,Bassco,Soyer,Bassco Soyer,,8,666,Gil Vicente FC,GVFC,3,MID,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,49,0.0
 298,702004,Guilherme,Machado Caldeira Mota Freitas,Guilherme Freitas,,8,666,Gil Vicente FC,GVFC,3,MID,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,42,0.0
-299,220212,Lucas Alexandre,Galdino de Azevedo,Lucão,,8,666,Gil Vicente FC,GVFC,1,GK,a,,1350,0,0,6,14,0,0,0,2,0,35,0,0,0,0,23,63,47,9.7
-300,176618,Héctor,Hernández,Hector Hernández,,8,666,Gil Vicente FC,GVFC,4,FWD,a,,526,4,1,4,2,0,0,0,2,0,0,1,0,1,4,14,38,59,3.3
+299,220212,Lucas Alexandre,Galdino de Azevedo,Lucão,,8,666,Gil Vicente FC,GVFC,1,GK,a,,1440,0,0,6,15,0,0,0,2,0,38,0,0,0,0,23,66,47,9.7
+300,176618,Héctor,Hernández,Hector Hernández,,8,666,Gil Vicente FC,GVFC,4,FWD,a,,537,4,1,4,2,0,0,0,2,0,0,1,0,1,4,15,39,59,3.3
 301,220227,Weverson,Moreira da Costa,Weverson,,8,666,Gil Vicente FC,GVFC,2,DEF,a,,346,0,1,2,3,0,0,0,2,0,0,0,2,0,2,30,21,44,0.3
-302,102384,Ricardo,de Sousa Esgaio,R. Esgaio,,8,666,Gil Vicente FC,GVFC,2,DEF,a,,1232,0,1,5,14,0,0,0,5,0,0,4,6,0,16,101,53,52,10.9
-303,674274,José Augusto,Silva,José Silva,,8,666,Gil Vicente FC,GVFC,2,DEF,a,,246,0,0,2,2,0,0,0,0,0,0,0,2,0,4,15,17,44,0.1
-304,653517,Walace,dos Santos França,Walace França,,8,666,Gil Vicente FC,GVFC,4,FWD,a,,542,4,0,2,6,0,0,0,1,0,0,1,0,1,4,19,33,52,0.8
-305,492661,Andreas,Lausen,Lausen,,8,666,Gil Vicente FC,GVFC,3,MID,a,,894,1,1,4,7,0,0,0,1,0,0,3,2,1,13,41,39,47,0.7
-306,491002,Diogo,Ferreira Prioste,Diogo Prioste,,8,666,Gil Vicente FC,GVFC,3,MID,a,,885,0,0,3,11,0,0,0,2,0,0,3,4,0,9,20,31,49,0.6
-307,614994,David Miguel,Madeira Moreira,David Moreira,,8,666,Gil Vicente FC,GVFC,2,DEF,a,,1014,0,1,4,9,0,0,0,1,0,0,2,4,0,9,80,47,45,1.6
+302,102384,Ricardo,de Sousa Esgaio,R. Esgaio,,8,666,Gil Vicente FC,GVFC,2,DEF,a,,1322,0,1,5,15,0,0,0,5,0,0,4,6,0,16,105,55,52,10.9
+303,674274,José Augusto,Silva,José Silva,,8,666,Gil Vicente FC,GVFC,2,DEF,a,,336,0,0,2,3,0,0,0,0,0,0,0,2,0,4,18,19,44,0.1
+304,653517,Walace,dos Santos França,Walace França,,8,666,Gil Vicente FC,GVFC,4,FWD,a,,620,4,0,2,7,0,0,0,2,0,0,1,0,1,4,21,34,52,0.8
+305,492661,Andreas,Lausen,Lausen,,8,666,Gil Vicente FC,GVFC,3,MID,a,,950,2,1,4,8,0,0,0,1,0,0,3,2,1,13,41,45,47,0.7
+306,491002,Diogo,Ferreira Prioste,Diogo Prioste,,8,666,Gil Vicente FC,GVFC,3,MID,a,,905,0,0,3,11,0,0,0,2,0,0,3,4,0,9,20,32,49,0.6
+307,614994,David Miguel,Madeira Moreira,David Moreira,,8,666,Gil Vicente FC,GVFC,2,DEF,a,,1104,0,1,4,10,0,0,0,1,0,0,2,4,0,10,87,49,45,1.6
 598,180359,Samuel,Portugal Lima,Samuel Portugal,Samuel Portugal,8,666,Gil Vicente FC,GVFC,1,GK,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,49,0.2
 607,545881,Mohamed,Kaba,Kaba,,8,666,Gil Vicente FC,GVFC,4,FWD,a,,305,0,1,0,6,0,0,0,3,0,0,0,0,0,1,4,11,45,0.2
 621,748124,Tiago,Rêgo Ferreira,Tiago Ferreira,Tiago Ferreira,8,666,Gil Vicente FC,GVFC,1,GK,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,40,0.0
@@ -348,7 +348,7 @@ player_id,opta_id,first_name,second_name,web_name,known_name,team_id,team_opta_i
 350,102637,Jakub,Brabec,Jakub Brabec,,10,2847,Rio Ave FC,RAFC,2,DEF,a,,87,0,0,1,1,0,0,0,1,0,0,0,2,0,0,14,8,42,0.2
 351,567802,Diogo,Bezerra de Oliveira,Diogo Bezerra,,10,2847,Rio Ave FC,RAFC,3,MID,a,,1182,1,4,3,24,0,0,0,1,0,0,6,0,0,17,15,55,60,1.1
 352,601477,Tamble Ulisses,Folgado Monteiro,Tamble Monteiro,,10,2847,Rio Ave FC,RAFC,4,FWD,a,,752,4,0,2,17,0,0,0,2,0,0,0,0,0,1,20,39,57,0.3
-353,688894,Gustavo,Teixeira Lopes da Conceição,Gustavo Mancha,,10,2847,Rio Ave FC,RAFC,2,DEF,a,,863,0,2,0,23,0,0,0,0,0,0,0,8,0,1,89,26,48,0.1
+353,688894,Gustavo,Teixeira Lopes da Conceição,Gustavo Mancha,,10,2847,Rio Ave FC,RAFC,2,DEF,a,,863,0,2,0,23,0,0,0,0,0,0,0,8,0,1,89,26,48,0.2
 354,610895,Jalen,Blesa,Jalen Blesa,,10,2847,Rio Ave FC,RAFC,4,FWD,a,,1028,4,1,2,25,0,0,0,2,0,0,1,0,3,10,30,49,67,2.2
 355,497316,Ennio,van der Gouw,Ennio van der Gouw,,10,2847,Rio Ave FC,RAFC,1,GK,a,,1080,0,0,2,25,0,0,0,0,0,37,0,0,0,0,15,38,49,0.8
 356,532666,Ryan Guilherme,da Silva Pae,Ryan Guilherme,,10,2847,Rio Ave FC,RAFC,3,MID,a,,241,0,0,1,2,0,0,0,1,0,0,0,0,0,3,11,8,48,0.0
@@ -374,17 +374,17 @@ player_id,opta_id,first_name,second_name,web_name,known_name,team_id,team_opta_i
 392,447171,Lucas,Soares de Almeida,Lucas Soares,,11,3084,Santa Clara,CDSC,2,DEF,d,Lesão Desconhecida / Unknown Injury,740,0,2,5,5,0,0,0,3,0,0,0,0,0,2,35,40,49,0.4
 393,201224,Pedro Jorge,Pacheco Seabra,Pedro Pacheco,,11,3084,Santa Clara,CDSC,2,DEF,a,,1231,1,1,7,12,0,0,0,3,2,0,1,12,0,6,123,65,46,17.5
 394,545536,Sidney Alexssander,Pena de Lima,Sidney Lima,,11,3084,Santa Clara,CDSC,2,DEF,n,Emprestado / On Loan,90,0,0,0,2,0,0,0,0,0,0,0,2,0,0,10,3,48,3.1
-395,495546,Vinícius,Lopes da Silva,Vinícius Lopes,,11,3084,Santa Clara,CDSC,3,MID,a,,1041,2,2,7,10,0,0,0,3,0,0,8,0,0,21,42,58,63,5.4
+395,495546,Vinícius,Lopes da Silva,Vinícius Lopes,,11,3084,Santa Clara,CDSC,3,MID,a,,1041,2,2,7,10,0,0,0,3,0,0,8,0,0,21,42,58,63,5.3
 396,697414,José Luís,Rocha Tavares,José Tavares,,11,3084,Santa Clara,CDSC,3,MID,a,,1190,1,3,6,11,0,0,0,3,0,0,5,6,1,17,59,57,47,2.9
 397,532614,Matheus,Nunes Fagundes de Araújo,MT,,11,3084,Santa Clara,CDSC,2,DEF,d,Lesão no Joelho / Knee Injuty,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,48,0.2
-398,176492,Pedro Miguel,Dinis Ferreira,Pedro Ferreira,,11,3084,Santa Clara,CDSC,3,MID,a,,1185,1,0,6,10,0,0,0,4,0,0,4,16,1,10,103,56,45,2.2
+398,176492,Pedro Miguel,Dinis Ferreira,Pedro Ferreira,,11,3084,Santa Clara,CDSC,3,MID,a,,1185,1,0,6,10,0,0,0,4,0,0,4,16,1,10,103,56,45,2.3
 399,625770,João Pedro,Augusto Mourão Costa,João Costa,,11,3084,Santa Clara,CDSC,4,FWD,n,Emprestado / On Loan,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,48,0.1
 400,574929,Brenner Lucas,Gonçalves Santos,Brenner Lucas,,11,3084,Santa Clara,CDSC,3,MID,a,,964,3,1,6,9,0,0,0,1,0,0,3,2,1,11,34,57,55,0.9
 401,471439,Cristian,de Lima,Cristian,,11,3084,Santa Clara,CDSC,1,GK,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,39,0.3
 402,622609,Rodrigo Miguel,Azevedo Mendes,Rodrigo Mendes,,11,3084,Santa Clara,CDSC,2,DEF,u,Transferido Definitivamente / Permanent Transfer,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,40,0.0
 403,714943,Tiago,Ribeiro Duarte,Tiago Duarte,,11,3084,Santa Clara,CDSC,3,MID,a,,228,0,0,0,3,0,0,0,0,0,0,0,2,0,0,16,8,44,0.0
 404,488074,Welinton,Macedo dos Santos,Welinton,,11,3084,Santa Clara,CDSC,3,MID,a,,212,1,2,0,3,0,0,0,0,0,0,0,0,0,4,11,24,48,0.1
-405,165812,Gonçalo,Mendes Paciência,Gonçalo Paciência,,11,3084,Santa Clara,CDSC,4,FWD,a,,818,5,1,5,6,0,0,0,1,0,0,3,0,2,8,25,55,57,31.1
+405,165812,Gonçalo,Mendes Paciência,Gonçalo Paciência,,11,3084,Santa Clara,CDSC,4,FWD,a,,818,5,1,5,6,0,0,0,1,0,0,3,0,2,8,25,55,57,31.0
 406,566253,Andrey,Felisberto dos Santos,Andrey,,11,3084,Santa Clara,CDSC,3,MID,n,Emprestado / On Loan,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,43,0.0
 407,638268,Luis Fernando,Santos Oliveira,Luis Fernando,,11,3084,Santa Clara,CDSC,4,FWD,a,,582,4,2,3,5,0,0,0,2,0,0,3,2,0,12,12,46,47,1.1
 408,424523,Guilherme Kennedy,Romão,Guilherme Romão,,11,3084,Santa Clara,CDSC,2,DEF,a,,1296,0,2,7,11,0,0,0,3,0,0,4,2,0,15,88,62,47,3.6
@@ -417,50 +417,50 @@ player_id,opta_id,first_name,second_name,web_name,known_name,team_id,team_opta_i
 472,470551,Lukás,Hornícek,Hornícek,,12,372,SC Braga,SCB,1,GK,u,Transferido Definitivamente / Permanent Transfer,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,55,1.6
 473,560540,João Gonçalo,Carapinha Carvalho,João Carvalho,,12,372,SC Braga,SCB,1,GK,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,43,0.2
 474,200602,Tiago,Magalhães de Sá,Tiago Sá,,12,372,SC Braga,SCB,1,GK,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,43,0.2
-475,437481,Víctor,Gómez,Victor Gómez,,12,372,SC Braga,SCB,2,DEF,a,,1110,0,2,4,16,0,0,0,2,0,0,3,2,0,10,60,45,59,13.4
+475,437481,Víctor,Gómez,Victor Gómez,,12,372,SC Braga,SCB,2,DEF,a,,1200,0,2,5,16,0,0,0,2,0,0,3,2,0,11,63,51,59,13.4
 476,229959,Sikou,Niakaté,Niakaté,,12,372,SC Braga,SCB,2,DEF,i,Ruptura do Tendão de Aquiles / Achilles Tendon Rupture,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,49,0.4
 477,450537,Bright,Arrey-Mbi,Arrey-Mbi,,12,372,SC Braga,SCB,2,DEF,a,,370,0,0,0,6,0,0,0,0,0,0,1,0,0,3,27,8,48,0.8
 478,634325,Jónatas Xavier,Zamith Oliveira Noro,Jónatas Noro,,12,372,SC Braga,SCB,2,DEF,u,Transferido Definitivamente / Permanent Transfer,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,50,0.0
-479,546934,Gabri,Martínez,Gabri Martínez,,12,372,SC Braga,SCB,3,MID,a,,588,3,2,2,8,0,0,0,2,1,0,2,0,0,9,13,37,64,0.9
-480,155476,Ricardo Jorge,da Luz Horta,Ricardo Horta,,12,372,SC Braga,SCB,3,MID,a,,957,4,2,3,15,0,0,1,1,0,0,13,0,3,28,31,66,99,6.8
+479,546934,Gabri,Martínez,Gabri Martínez,,12,372,SC Braga,SCB,3,MID,a,,633,3,2,2,8,0,0,0,2,1,0,2,0,0,10,14,38,64,0.9
+480,155476,Ricardo Jorge,da Luz Horta,Ricardo Horta,,12,372,SC Braga,SCB,3,MID,a,,1002,4,2,3,15,0,0,1,1,0,0,13,0,3,28,32,67,99,6.8
 481,622621,Rúben Alexandre,Soares Furtado,Rúben Furtado,,12,372,SC Braga,SCB,3,MID,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,44,0.0
-482,549740,Jean-Baptiste,Gorby,Gorby,,12,372,SC Braga,SCB,3,MID,a,,847,0,3,2,14,0,0,0,3,0,0,2,6,0,9,36,37,54,0.6
-483,561806,Diego Henrique,Oliveira Rodrigues,Diego Rodrigues,,12,372,SC Braga,SCB,3,MID,a,,201,1,0,0,5,0,0,0,0,0,0,0,0,1,3,9,14,46,0.2
+482,549740,Jean-Baptiste,Gorby,Gorby,,12,372,SC Braga,SCB,3,MID,a,,937,0,3,3,14,0,0,0,3,0,0,3,6,0,11,42,41,54,0.6
+483,561806,Diego Henrique,Oliveira Rodrigues,Diego Rodrigues,,12,372,SC Braga,SCB,3,MID,a,,210,1,0,0,5,0,0,0,0,0,0,0,0,1,4,10,15,46,0.2
 484,634318,Guilherme,Costa Barbosa,Guilherme Barbosa,,12,372,SC Braga,SCB,3,MID,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,43,0.0
-485,19624,João Filipe,Iria Santos Moutinho,João Moutinho,,12,372,SC Braga,SCB,3,MID,a,,1087,0,1,5,12,0,0,0,2,0,0,8,2,0,23,63,43,54,3.6
+485,19624,João Filipe,Iria Santos Moutinho,João Moutinho,,12,372,SC Braga,SCB,3,MID,a,,1132,0,1,5,12,0,0,0,2,0,0,8,2,0,23,64,44,54,3.6
 486,244663,Vitor,Carvalho Vieira,Vitor Carvalho,,12,372,SC Braga,SCB,3,MID,a,,728,0,1,2,11,0,0,0,2,0,0,0,10,0,3,74,31,52,4.0
-487,476135,Fran,Navarro,Navarro,,12,372,SC Braga,SCB,4,FWD,a,,628,1,0,2,8,0,0,0,2,0,0,1,0,0,7,17,22,74,3.3
+487,476135,Fran,Navarro,Navarro,,12,372,SC Braga,SCB,4,FWD,a,,673,1,1,2,8,0,0,0,2,0,0,1,0,0,8,18,26,74,3.3
 488,531827,Gustaf,Lagerbielke,Gustaf Lagerbielke,,12,372,SC Braga,SCB,2,DEF,d,Lesão Desconhecida / Unknown Injury,815,1,1,3,9,0,0,0,2,0,0,0,2,0,4,61,38,58,5.0
 489,497807,Leonardo Filipe,Cruz Lelo,Leonardo Lelo,,12,372,SC Braga,SCB,2,DEF,n,Emprestado / On Loan,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,54,1.8
 490,634874,Nuno Miguel,Ferreira Matos,Nuno Matos,,12,372,SC Braga,SCB,2,DEF,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,40,0.1
 491,624753,Yanis,Franklin da Rocha,Yanis da Rocha,,12,372,SC Braga,SCB,3,MID,u,Transferido Definitivamente / Permanent Transfer,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,45,0.0
-492,590163,Maho Yepie Dorgeles,Guy-Mario Bocha,Mario Dorgeles,,12,372,SC Braga,SCB,3,MID,a,,564,0,1,2,9,0,0,0,0,0,0,4,0,0,16,14,25,69,1.1
-493,504584,Pau,Victor Delgado,Pau Victor,,12,372,SC Braga,SCB,4,FWD,a,,1107,7,2,4,15,0,0,0,4,0,0,7,2,1,20,24,71,89,14.3
-494,716483,Fodé Carlos,Gaspar Pascoal,Fodé Pascoal,,12,372,SC Braga,SCB,2,DEF,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,44,0.0
+492,590163,Maho Yepie Dorgeles,Guy-Mario Bocha,Mario Dorgeles,,12,372,SC Braga,SCB,3,MID,a,,609,0,2,2,9,0,0,0,0,0,0,4,0,0,17,16,29,69,1.1
+493,504584,Pau,Victor Delgado,Pau Victor,,12,372,SC Braga,SCB,4,FWD,a,,1187,7,2,5,15,0,0,0,4,0,0,8,2,1,23,25,74,89,14.3
+494,716483,Fodé Carlos,Gaspar Pascoal,Fodé Pascoal,,12,372,SC Braga,SCB,2,DEF,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,43,0.0
 495,498132,Adrian,Barisic,Barišić,,12,372,SC Braga,SCB,2,DEF,d,Lesão Desconhecida / Unknown Injury,510,0,1,3,4,0,0,0,0,0,0,1,2,0,3,38,29,54,0.3
-496,551284,Demir Ege,Tiknaz,Tiknaz,,12,372,SC Braga,SCB,3,MID,a,,462,0,2,2,7,0,0,0,1,0,0,1,2,0,6,28,24,52,2.6
+496,551284,Demir Ege,Tiknaz,Tiknaz,,12,372,SC Braga,SCB,3,MID,a,,507,0,2,2,7,0,0,0,2,0,0,1,2,0,7,32,24,52,2.6
 497,737697,Luis,Teixeira Pinto,Luisinho,,12,372,SC Braga,SCB,3,MID,n,Emprestado / On Loan,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,43,0.0
-498,551195,Diogo,Martins Travassos,Diogo Travassos,,12,372,SC Braga,SCB,2,DEF,a,,708,0,0,3,10,1,0,0,1,1,0,1,0,0,5,42,22,53,10.0
+498,551195,Diogo,Martins Travassos,Diogo Travassos,,12,372,SC Braga,SCB,2,DEF,a,,798,0,0,4,10,1,0,0,1,1,0,1,0,0,5,50,28,53,10.0
 499,588871,João Miguel Vieira,Freitas Silva Marques,João Marques,,12,372,SC Braga,SCB,3,MID,n,Emprestado / On Loan,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,48,0.0
-500,468232,Gabriel,Silva Vieira,Gabriel Silva,,12,372,SC Braga,SCB,3,MID,a,,576,2,1,1,8,0,0,0,1,0,0,3,0,1,10,19,34,67,3.5
+500,468232,Gabriel,Silva Vieira,Gabriel Silva,,12,372,SC Braga,SCB,3,MID,a,,651,4,1,2,8,0,0,0,1,0,0,4,0,2,12,22,50,67,3.6
 501,632860,Afonso,Dias Sousa,Afonso Sousa,,12,372,SC Braga,SCB,2,DEF,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,39,0.1
-502,498667,Adrian,Bajrami,Bajrami,,12,372,SC Braga,SCB,2,DEF,a,,499,0,0,1,9,0,0,0,2,0,0,0,0,0,0,48,12,52,0.7
-503,519841,Sergio,Barcia,Barcia,,12,372,SC Braga,SCB,2,DEF,a,,774,0,0,2,13,0,0,0,4,0,0,0,2,0,2,55,19,51,0.5
+502,498667,Adrian,Bajrami,Bajrami,,12,372,SC Braga,SCB,2,DEF,a,,589,0,0,2,9,0,0,0,2,0,0,0,2,0,0,59,20,52,0.7
+503,519841,Sergio,Barcia,Barcia,,12,372,SC Braga,SCB,2,DEF,a,,864,0,0,3,13,0,0,0,4,0,0,0,4,0,2,66,27,51,0.5
 504,648050,João,Soares Aragão,João Aragão,,12,372,SC Braga,SCB,3,MID,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,44,0.0
 505,622000,Rodrigo Osório,Mordomo Silva,Rodrigo Silva,,12,372,SC Braga,SCB,3,MID,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,45,0.0
 506,226973,Jonas,Wind,Wind,,12,372,SC Braga,SCB,4,FWD,d,Lesão Desconhecida / Unknown Injury,101,1,0,0,1,0,0,0,0,0,0,0,0,1,1,2,10,80,0.8
-507,482855,Bernardo,Caltabiano Parise Fontes,Bernardo Fontes,,12,372,SC Braga,SCB,1,GK,a,,1350,0,0,5,19,1,0,0,1,0,32,0,0,0,0,15,49,49,12.0
+507,482855,Bernardo,Caltabiano Parise Fontes,Bernardo Fontes,,12,372,SC Braga,SCB,1,GK,a,,1440,0,0,6,19,1,0,0,1,0,36,0,0,0,0,16,57,49,12.0
 508,648059,Romário,Fernandes Cunha,Romário Cunha,,12,372,SC Braga,SCB,1,GK,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,40,0.2
 509,584627,Denis,Huseinbasic,Huseinbasic,,12,372,SC Braga,SCB,3,MID,a,,170,0,1,0,2,0,0,0,0,0,0,0,0,0,1,6,11,53,0.1
 614,728700,António Gil,Lourenço Oliveira Valério Branco,António Gil,António Gil,12,372,SC Braga,SCB,3,MID,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,45,0.0
 627,579279,Jovan,Milosevic,Milošević,,12,372,SC Braga,SCB,4,FWD,a,,366,0,0,1,4,0,0,0,0,0,0,2,0,0,5,10,15,78,0.1
 635,669939,Tomás,Marqués,Tommy Marqués,,12,372,SC Braga,SCB,3,MID,d,Lesão Desconhecida / Unknown Injury,162,0,0,0,3,0,0,0,0,0,0,1,0,0,2,9,8,53,0.0
-702,766511,Flinto Augusto,Patrão da Costa,Flinto Costa,Flinto Costa,12,372,SC Braga,SCB,3,MID,a,,26,0,0,0,1,0,0,0,0,0,0,0,0,0,1,1,1,55,0.0
+702,766511,Flinto Augusto,Patrão da Costa,Flinto Costa,Flinto Costa,12,372,SC Braga,SCB,3,MID,a,,40,0,0,0,1,0,0,0,0,0,0,0,0,0,2,1,2,55,0.0
 510,124097,Rui Tiago,Dantas da Silva,Rui Silva,,13,255,Sporting CP,SCP,1,GK,a,,720,0,0,2,9,2,0,0,0,0,16,0,0,0,0,5,24,56,4.4
 511,550239,Francisco Diogo,Pereira da Silva,Francisco Silva,,13,255,Sporting CP,SCP,1,GK,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,45,0.0
 512,551193,Diego,Callai Silva,Diego Callai,,13,255,Sporting CP,SCP,1,GK,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,44,0.0
 513,532091,Zeno,Debast,Debast,,13,255,Sporting CP,SCP,2,DEF,a,,397,0,0,3,3,0,0,0,0,1,0,0,0,0,2,23,17,54,1.4
-514,564899,Iván,Fresneda,Fresneda,,13,255,Sporting CP,SCP,2,DEF,a,,1183,0,4,5,13,1,0,0,1,0,0,4,0,0,12,82,58,63,7.1
+514,564899,Iván,Fresneda,Fresneda,,13,255,Sporting CP,SCP,2,DEF,a,,1183,0,4,5,13,1,0,0,1,0,0,4,0,0,12,82,58,63,7.0
 515,568420,Ousmane,Diomande,Diomande,,13,255,Sporting CP,SCP,2,DEF,u,Transferido Definitivamente / Permanent Transfer,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,60,1.1
 516,672064,Lucas,Taibo,Taibo,,13,255,Sporting CP,SCP,2,DEF,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,44,0.0
 517,626423,Bruno,Cardoso Ramos de Carvalho,Bruno Ramos,,13,255,Sporting CP,SCP,2,DEF,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,45,0.0
@@ -505,7 +505,7 @@ player_id,opta_id,first_name,second_name,web_name,known_name,team_id,team_opta_i
 553,546426,João Miguel,Teixeira Mendes,João Mendes,,14,371,Vitória SC,VSC,2,DEF,i,Lesão Desconhecida / Unknown Injury,990,0,1,4,12,0,0,0,1,0,0,3,6,0,10,66,46,49,4.6
 554,545581,Miguel Ângelo,Gomes Ferreira Magalhães,Miguel Maga,,14,371,Vitória SC,VSC,2,DEF,a,,144,0,0,0,4,0,0,0,0,0,0,1,0,0,3,3,5,42,1.0
 555,499141,Ricardo Jorge,Fernandes Ribeiro,Rika,,14,371,Vitória SC,VSC,2,DEF,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,39,0.2
-556,684064,Rodrigo,Magro Silva,Rodrigo Silva,,14,371,Vitória SC,VSC,2,DEF,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,38,0.1
+556,684064,Rodrigo,Magro Silva,Rodrigo Silva,,14,371,Vitória SC,VSC,2,DEF,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,38,0.2
 557,534809,Vando Baifas,Félix,Vando Félix,,14,371,Vitória SC,VSC,3,MID,u,Transferido Definitivamente / Permanent Transfer,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,50,0.0
 558,482307,Benedito Mambuene,Mukendi,Beni,,14,371,Vitória SC,VSC,3,MID,d,Lesão Desconhecida / Unknown Injury,729,0,0,3,9,0,0,0,0,0,0,1,8,0,4,46,30,47,1.0
 559,620467,Rodrigo,Silva Duarte,Rodrigo Duarte,,14,371,Vitória SC,VSC,3,MID,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,44,0.0
@@ -544,44 +544,44 @@ player_id,opta_id,first_name,second_name,web_name,known_name,team_id,team_opta_i
 690,225292,Alan,de Souza Guimarães,Alanzinho,Alan,14,371,Vitória SC,VSC,3,MID,a,,199,1,2,0,4,0,0,0,1,0,0,1,0,0,8,12,20,50,0.1
 699,619521,Mohammed,Kebdani,Kebdani,,14,371,Vitória SC,VSC,2,DEF,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,40,0.0
 701,648064,Tomás,Ferreira Rodrigues,Tomás Rodrigues,Tomás Rodrigues,14,371,Vitória SC,VSC,2,DEF,a,,270,0,0,1,2,0,0,0,1,0,0,0,2,0,0,25,11,40,0.2
-242,216050,Diogo,Meireles da Costa,Diogo Costa,,15,201,FC Porto,FCP,1,GK,a,,1350,0,0,7,12,0,0,0,0,0,30,0,0,0,3,11,64,66,62.3
+242,216050,Diogo,Meireles da Costa,Diogo Costa,,15,201,FC Porto,FCP,1,GK,a,,1440,0,0,7,13,0,0,0,0,0,30,0,0,0,3,11,66,66,62.3
 243,79404,Cláudio Pires,Morais Ramos,Cláudio Ramos,,15,201,FC Porto,FCP,1,GK,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,53,0.6
-244,486212,Zaidu,Sanusi,Zaidu,,15,201,FC Porto,FCP,2,DEF,a,,747,0,0,5,6,0,0,0,1,0,0,0,0,0,2,34,36,54,3.0
+244,486212,Zaidu,Sanusi,Zaidu,,15,201,FC Porto,FCP,2,DEF,a,,809,0,0,5,7,0,0,0,1,0,0,0,0,0,2,39,38,54,3.0
 245,441052,Nehuén,Pérez,Nehuen Pérez,,15,201,FC Porto,FCP,2,DEF,a,,158,1,0,1,1,0,0,0,0,0,0,0,0,1,2,11,19,54,1.0
 246,428400,Francisco,Sampaio de Moura,Moura,,15,201,FC Porto,FCP,2,DEF,a,,292,0,1,0,3,0,0,0,1,0,0,0,0,0,1,20,11,57,0.9
-247,551367,Martim,Moreira Moutinho Fernandes,Martim,,15,201,FC Porto,FCP,2,DEF,a,,450,1,0,3,4,0,0,0,1,0,0,1,0,1,2,25,32,57,1.4
-248,424821,Eduardo Gabriel,Aquino Cossa,Pepê,,15,201,FC Porto,FCP,3,MID,a,,1210,0,8,7,10,0,0,0,3,0,0,10,0,0,27,32,67,79,3.0
+247,551367,Martim,Moreira Moutinho Fernandes,Martim,,15,201,FC Porto,FCP,2,DEF,a,,477,1,0,3,4,0,0,0,1,0,0,1,0,1,2,27,33,57,1.4
+248,424821,Eduardo Gabriel,Aquino Cossa,Pepê,,15,201,FC Porto,FCP,3,MID,a,,1300,0,8,7,11,0,0,0,3,0,0,10,0,0,27,35,69,79,3.0
 249,577109,William,Gomes Carvalho Santos,William Gomes,,15,201,FC Porto,FCP,3,MID,a,,672,2,2,3,5,0,0,0,2,0,0,5,0,1,12,29,43,83,2.7
 250,436806,Stephen,Eustáquio,Eustáquio,,15,201,FC Porto,FCP,3,MID,u,Transferido Definitivamente / Permanent Transfer,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,55,0.1
 251,514587,Alan,Varela,Varela,,15,201,FC Porto,FCP,3,MID,a,,306,0,0,0,4,0,0,0,2,0,0,0,2,0,2,28,11,58,0.6
 252,550253,André Luís,Rocha Oliveira,André Oliveira,,15,201,FC Porto,FCP,3,MID,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,55,0.0
 253,569701,João Pedro,Moreira Teixeira,João Teixeira,,15,201,FC Porto,FCP,3,MID,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,50,0.0
 254,593207,Rodrigo,Mora de Carvalho,R. Mora,,15,201,FC Porto,FCP,3,MID,u,Transferido Definitivamente / Permanent Transfer,15,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,1,80,0.2
-255,624878,Samu,Aghehowa,Samu,,15,201,FC Porto,FCP,4,FWD,a,,428,4,1,3,4,0,0,0,0,0,0,2,0,1,7,3,37,115,1.9
+255,624878,Samu,Aghehowa,Samu,,15,201,FC Porto,FCP,4,FWD,a,,500,5,1,3,5,0,0,0,0,0,0,2,0,1,8,3,43,115,2.0
 256,596063,Deniz,Gül,Gül,,15,201,FC Porto,FCP,4,FWD,u,Transferido Definitivamente / Permanent Transfer,91,0,0,1,0,0,0,0,0,0,0,1,0,0,3,2,5,85,1.0
 257,230567,João Paulo,Santos da Costa,João Costa,,15,201,FC Porto,FCP,1,GK,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,39,0.1
 258,561807,Diogo,Dias Fernandes,Diogo Fernandes,,15,201,FC Porto,FCP,1,GK,n,Emprestado / On Loan,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,39,0.0
-259,586843,Alberto,Oliveira Baio,Alberto Costa,,15,201,FC Porto,FCP,2,DEF,a,,1081,0,3,5,12,0,0,0,1,0,0,8,2,0,23,69,62,66,5.8
+259,586843,Alberto,Oliveira Baio,Alberto Costa,,15,201,FC Porto,FCP,2,DEF,a,,1171,0,3,5,13,0,0,0,1,0,0,8,2,0,24,72,64,66,5.8
 260,568504,Dominik,Prpić,Prpić,,15,201,FC Porto,FCP,2,DEF,a,,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,54,0.1
 261,503593,Gabriel,Costa Brás,Gabriel Brás,,15,201,FC Porto,FCP,2,DEF,u,Emprestado / On Loan,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,50,0.0
-262,590186,Victor,Mow Froholdt,Froholdt,,15,201,FC Porto,FCP,3,MID,a,,1259,5,3,7,11,0,0,0,2,0,0,3,6,2,13,47,81,86,26.7
-263,490799,Borja,Sainz Eguskiza,Borja Sainz,,15,201,FC Porto,FCP,3,MID,a,,536,8,2,2,5,0,0,0,2,0,0,1,0,1,8,11,70,80,1.1
-264,514189,Gabriel,Veiga Novas,Gabri Veiga,,15,201,FC Porto,FCP,3,MID,a,,997,7,6,8,7,0,0,0,2,0,0,10,2,2,32,39,104,89,36.6
-265,171771,Jan,Kacper Bednarek,Bednarek,,15,201,FC Porto,FCP,2,DEF,a,,1260,1,0,7,11,0,0,0,4,0,0,0,18,0,7,145,74,70,30.5
+262,590186,Victor,Mow Froholdt,Froholdt,,15,201,FC Porto,FCP,3,MID,a,,1344,5,3,7,12,0,0,0,2,0,0,3,6,2,13,49,83,86,26.7
+263,490799,Borja,Sainz Eguskiza,Borja Sainz,,15,201,FC Porto,FCP,3,MID,a,,608,9,2,2,6,0,0,0,2,0,0,1,0,2,8,11,79,80,1.1
+264,514189,Gabriel,Veiga Novas,Gabri Veiga,,15,201,FC Porto,FCP,3,MID,a,,1059,7,8,8,8,0,0,0,2,0,0,12,2,2,36,42,114,89,36.6
+265,171771,Jan,Kacper Bednarek,Bednarek,,15,201,FC Porto,FCP,2,DEF,a,,1350,2,0,7,12,0,0,0,4,0,0,0,18,0,7,154,82,70,30.5
 266,576659,Martim,Araújo Cunha,Martim Cunha,,15,201,FC Porto,FCP,2,DEF,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,47,0.0
-268,214860,Pablo,Rosario,Rosario,,15,201,FC Porto,FCP,3,MID,a,,1105,1,2,6,8,0,0,0,2,0,0,2,0,1,9,65,44,60,0.9
-269,440854,Jakub,Kiwior,Kiwior,,15,201,FC Porto,FCP,2,DEF,a,,1350,1,1,7,12,0,0,0,2,0,0,3,2,1,10,93,68,62,60.7
+268,214860,Pablo,Rosario,Rosario,,15,201,FC Porto,FCP,3,MID,a,,1195,1,2,6,9,0,0,0,2,0,0,2,0,1,9,69,46,60,0.9
+269,440854,Jakub,Kiwior,Kiwior,,15,201,FC Porto,FCP,2,DEF,a,,1440,1,1,7,13,0,0,0,2,0,0,4,2,1,12,101,71,62,60.6
 270,576669,André Alexandre,Mendes Miranda,André Miranda,,15,201,FC Porto,FCP,3,MID,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,50,0.0
-271,638946,Oskar,Pietuszewski,Oskar Pietuszewski,,15,201,FC Porto,FCP,3,MID,a,,167,1,0,0,3,0,0,0,1,0,0,0,0,1,1,3,12,93,0.8
+271,638946,Oskar,Pietuszewski,Oskar Pietuszewski,,15,201,FC Porto,FCP,3,MID,a,,184,1,0,0,3,0,0,0,1,0,0,0,0,1,1,3,13,93,0.8
 272,576662,Tiago,Silva,Tiago Silva,,15,201,FC Porto,FCP,3,MID,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,44,0.0
 273,668300,João,de Oliveira Afonso,João Afonso,,15,201,FC Porto,FCP,1,GK,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,49,0.1
 274,483073,Vasco José,Cardoso Sousa,Vasco Sousa,,15,201,FC Porto,FCP,3,MID,i,Fratura no Perónio / Fibula Fracture,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,55,0.0
-275,165811,André Miguel,Valente da Silva,André Silva,,15,201,FC Porto,FCP,4,FWD,a,,742,4,4,3,6,0,0,0,0,0,0,2,0,2,9,11,56,97,4.5
+275,165811,André Miguel,Valente da Silva,André Silva,,15,201,FC Porto,FCP,4,FWD,a,,759,4,4,3,6,0,0,0,0,0,0,2,0,2,9,11,57,97,4.5
 276,690614,Bernardo,Pinto Lima,Bernardo Lima,,15,201,FC Porto,FCP,3,MID,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,54,0.0
-277,455605,Hwang,Inbeom,Inbeom,,15,201,FC Porto,FCP,3,MID,a,,366,1,1,0,6,0,0,0,3,0,0,4,0,0,11,22,20,68,1.0
+277,455605,Hwang,Inbeom,Inbeom,,15,201,FC Porto,FCP,3,MID,a,,393,1,1,0,6,0,0,0,3,0,0,4,0,0,11,23,21,68,1.0
 619,648047,Duarte,Lopes da Cunha,Duarte Cunha,Duarte Cunha,15,201,FC Porto,FCP,3,MID,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,50,0.0
 620,715376,Eduardo,Monção Meireles Liberato Ferreira,Eduardo Ferreira,Eduardo Ferreira,15,201,FC Porto,FCP,4,FWD,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,50,0.0
-641,154344,Seko,Fofana,Fofana,Seko Fofana,15,201,FC Porto,FCP,3,MID,a,,43,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,4,75,0.0
+641,154344,Seko,Fofana,Fofana,Seko Fofana,15,201,FC Porto,FCP,3,MID,a,,47,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,5,75,0.0
 660,432234,Santiago,Giménez,Giménez,,15,201,FC Porto,FCP,4,FWD,d,Lesão Desconhecida / Unknown Injury,102,1,0,0,2,0,0,0,0,0,0,0,0,0,1,1,10,96,0.3
 661,685440,Gabriel,Ferreira de Carvalho,Gabriel Mec,Gabriel Mec,15,201,FC Porto,FCP,3,MID,a,,12,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,78,0.0
 662,616221,João Victor,de Souza Menezes,Souza,Souza,15,201,FC Porto,FCP,2,DEF,a,,45,0,0,0,0,0,0,0,0,0,0,0,0,0,0,5,1,48,0.0
@@ -592,7 +592,7 @@ player_id,opta_id,first_name,second_name,web_name,known_name,team_id,team_opta_i
 151,624465,Steven,Baseya,Baseya,,16,3531,FC Alverca,ALV,2,DEF,a,,981,0,0,2,17,0,0,0,0,1,0,2,4,0,5,83,28,39,1.8
 152,560110,Cédric,Nuozzi,Cédric Nuozzi,,16,3531,FC Alverca,ALV,2,DEF,a,,30,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,4,46,0.1
 153,564255,Junior Armando,Mendes,Junior Mendes,,16,3531,FC Alverca,ALV,3,MID,u,Transferido Definitivamente / Permanent Transfer,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,44,0.0
-154,510363,Francisco Jorge,Tavares Oliveira,Chiquinho,,16,3531,FC Alverca,ALV,3,MID,a,,946,2,5,4,12,0,0,0,5,1,0,12,0,0,30,31,58,57,8.0
+154,510363,Francisco Jorge,Tavares Oliveira,Chiquinho,,16,3531,FC Alverca,ALV,3,MID,a,,946,2,5,4,12,0,0,0,5,1,0,12,0,0,30,31,58,57,8.1
 155,683988,Davy,Gui,Davy Gui,,16,3531,FC Alverca,ALV,3,MID,s,Acumulação de Amarelos / Yellow Card Accumulation,1041,0,0,2,16,0,0,0,5,0,0,2,10,0,7,67,33,44,0.2
 156,524461,Gian,Cabezas,Gian Cabezas,,16,3531,FC Alverca,ALV,3,MID,u,Transferido Definitivamente / Permanent Transfer,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,40,3.2
 157,514692,Mateus Oliveira,Mendes,Mateus,,16,3531,FC Alverca,ALV,1,GK,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,39,0.3
@@ -633,48 +633,48 @@ player_id,opta_id,first_name,second_name,web_name,known_name,team_id,team_opta_i
 680,670072,Óscar,Torrellas,Torrellas,,16,3531,FC Alverca,ALV,2,DEF,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,39,0.0
 681,536694,Matheus,França de Oliveira,Matheus França,Matheus França,16,3531,FC Alverca,ALV,3,MID,a,,243,1,0,0,4,0,0,0,0,0,0,0,0,0,4,8,15,53,0.0
 360,696669,David,Ramos Freitas,David Freitas,,17,740,Marítimo M.,CSM,2,DEF,n,Emprestado / On Loan,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,39,0.1
-361,116632,Igor,de Carvalho Julião,Igor Julião,,17,740,Marítimo M.,CSM,2,DEF,a,,1081,0,0,1,25,0,0,0,5,0,0,3,0,0,13,57,17,44,0.7
+361,116632,Igor,de Carvalho Julião,Igor Julião,,17,740,Marítimo M.,CSM,2,DEF,a,,1152,0,0,1,27,0,0,0,5,0,0,3,0,0,14,65,18,44,0.7
 362,645909,Noah,Madsen,Madsen,,17,740,Marítimo M.,CSM,2,DEF,u,Transferido Definitivamente / Permanent Transfer,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,44,0.2
-363,213205,Paulo Henrique,Rodrigues Cabral,Paulo Henrique,,17,740,Marítimo M.,CSM,2,DEF,a,,1207,1,1,1,29,1,0,0,2,0,0,0,2,0,6,68,28,45,1.3
-364,560404,Rafael,Tavares Gomes Fernandes,Rafael Fernandes,,17,740,Marítimo M.,CSM,2,DEF,a,,716,0,0,1,14,0,0,0,0,0,0,0,6,0,3,60,21,42,3.3
+363,213205,Paulo Henrique,Rodrigues Cabral,Paulo Henrique,,17,740,Marítimo M.,CSM,2,DEF,a,,1297,1,1,1,31,1,0,0,2,0,0,0,2,0,6,72,29,45,1.3
+364,560404,Rafael,Tavares Gomes Fernandes,Rafael Fernandes,,17,740,Marítimo M.,CSM,2,DEF,a,,806,0,0,1,16,0,0,0,0,0,0,0,6,0,3,68,22,42,3.3
 365,539003,Rodrigo,da Rocha Borges,Rodrigo Borges,,17,740,Marítimo M.,CSM,2,DEF,u,Transferido Definitivamente / Permanent Transfer,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,45,0.0
-366,428392,Romain,Rodrigues Correia,Romain Correia,,17,740,Marítimo M.,CSM,2,DEF,a,,1168,1,0,1,26,0,0,0,0,1,0,0,8,0,1,109,31,49,1.0
+366,428392,Romain,Rodrigues Correia,Romain Correia,,17,740,Marítimo M.,CSM,2,DEF,a,,1258,1,0,1,28,0,0,0,1,1,0,0,8,0,1,114,31,49,1.0
 367,95205,Carlos Daniel,Cevada Teixeira,Carlos Daniel,,17,740,Marítimo M.,CSM,3,MID,u,Transferido Definitivamente / Permanent Transfer,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,54,0.0
 368,592923,José Miguel,Reis Melro,José Melro,,17,740,Marítimo M.,CSM,4,FWD,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,43,1.6
-369,662838,Maurice Osei,Boakye,Maurice Boakye,,17,740,Marítimo M.,CSM,3,MID,a,,212,1,1,0,6,0,0,0,1,0,0,2,0,1,4,10,23,53,0.1
+369,662838,Maurice Osei,Boakye,Maurice Boakye,,17,740,Marítimo M.,CSM,3,MID,a,,238,1,1,0,6,0,0,0,1,0,0,2,0,1,5,10,24,53,0.1
 370,440823,Enrique,Peña Zauner,Peña Zauner,,17,740,Marítimo M.,CSM,3,MID,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,43,0.1
-371,439259,Mohamed,Bouzaidi Diouri,Simo Bouzaidi,,17,740,Marítimo M.,CSM,3,MID,a,,527,2,0,1,12,0,0,0,2,0,0,2,0,0,9,11,25,52,0.7
+371,439259,Mohamed,Bouzaidi Diouri,Simo Bouzaidi,,17,740,Marítimo M.,CSM,3,MID,a,,610,2,0,1,14,0,0,0,2,0,0,3,0,0,12,12,28,52,0.7
 372,588086,Francisco Tomás,Aguiar Gomes,Xiko Gomes,,17,740,Marítimo M.,CSM,3,MID,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,44,0.1
-373,449992,José Gonçalo,Macedo Tabuaço,Gonçalo Tabuaço,,17,740,Marítimo M.,CSM,1,GK,a,,180,0,0,0,3,0,0,0,0,0,5,0,0,0,0,6,5,44,0.3
+373,449992,José Gonçalo,Macedo Tabuaço,Gonçalo Tabuaço,,17,740,Marítimo M.,CSM,1,GK,a,,270,0,0,0,5,0,0,0,0,0,8,0,0,0,0,9,7,44,0.3
 374,531227,Kimiss,Rabelina Zavala,Kimiss,,17,740,Marítimo M.,CSM,1,GK,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,45,0.0
 375,546533,João Pedro,Teixeira Silva,Pedro Teixeira,,17,740,Marítimo M.,CSM,1,GK,n,Emprestado / On Loan,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,45,0.0
-376,434708,Vladan,Danilovic,Danilovic,,17,740,Marítimo M.,CSM,3,MID,a,,859,1,3,1,17,0,0,0,3,0,0,2,0,0,5,40,35,43,0.6
-377,214388,Maxime,Dominguez,Dominguez,,17,740,Marítimo M.,CSM,3,MID,a,,444,0,1,0,8,0,0,0,2,0,0,3,2,0,9,22,21,49,0.0
+376,434708,Vladan,Danilovic,Danilovic,,17,740,Marítimo M.,CSM,3,MID,a,,949,1,3,1,19,0,0,0,4,0,0,3,2,0,7,47,39,43,0.6
+377,214388,Maxime,Dominguez,Dominguez,,17,740,Marítimo M.,CSM,3,MID,a,,507,0,1,0,10,0,0,0,3,0,0,4,2,0,11,27,23,49,0.0
 378,713720,Nélio Francisco,Santos Batista,Nélio Batista,,17,740,Marítimo M.,CSM,3,MID,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,44,0.0
 379,465201,Pedro Afonso,Costa Silva,Pedrinho,,17,740,Marítimo M.,CSM,3,MID,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,44,0.1
-380,181300,Raphael Gregório,Guzzo,Raphael Guzzo,,17,740,Marítimo M.,CSM,3,MID,a,,879,1,1,1,20,0,0,0,4,1,0,6,2,1,15,44,32,44,7.9
+380,181300,Raphael Gregório,Guzzo,Raphael Guzzo,,17,740,Marítimo M.,CSM,3,MID,a,,905,1,1,1,20,0,0,0,5,1,0,6,2,1,15,45,32,44,7.8
 381,546792,Rodrigo Marcos,Rodrigues Andrade,Rodrigo Andrade,,17,740,Marítimo M.,CSM,3,MID,a,,938,0,0,1,25,0,0,0,5,0,0,0,6,0,4,57,25,45,0.4
-382,566695,Martín,Tejón,Tejón,,17,740,Marítimo M.,CSM,3,MID,a,,1173,1,2,1,25,0,0,0,2,0,0,7,0,0,17,36,48,55,7.0
+382,566695,Martín,Tejón,Tejón,,17,740,Marítimo M.,CSM,3,MID,a,,1236,1,2,1,27,0,0,0,2,0,0,7,0,0,17,38,50,55,7.0
 383,436216,Alfonso,Pastor,Alfonso Pastor,,17,740,Marítimo M.,CSM,1,GK,a,,540,0,0,1,11,0,0,0,0,0,21,0,0,0,0,5,20,43,4.3
-384,494018,Adrián,Butzke Benavides,Adrián Butzke,,17,740,Marítimo M.,CSM,4,FWD,a,,1104,1,1,1,25,0,0,0,2,0,0,4,0,0,13,20,38,53,1.9
-385,216095,Nathanael,Ogbeta,Nathanael Ogbeta,,17,740,Marítimo M.,CSM,2,DEF,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,48,0.1
+384,494018,Adrián,Butzke Benavides,Adrián Butzke,,17,740,Marítimo M.,CSM,4,FWD,a,,1194,1,1,1,27,0,0,0,2,0,0,4,0,0,14,23,40,53,1.9
+385,216095,Nathanael,Ogbeta,Nathanael Ogbeta,,17,740,Marítimo M.,CSM,2,DEF,a,,18,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,48,0.1
 386,557980,Gábor Sándor,Szalai,Szalai,,17,740,Marítimo M.,CSM,2,DEF,a,,616,1,0,0,17,0,0,0,3,0,0,0,4,0,1,50,17,44,0.2
-387,449985,Tomás Franco,Tavares,Tomás Tavares,,17,740,Marítimo M.,CSM,2,DEF,a,,360,0,0,0,8,0,0,0,2,0,0,1,0,0,3,22,8,43,0.2
+387,449985,Tomás Franco,Tavares,Tomás Tavares,,17,740,Marítimo M.,CSM,2,DEF,a,,378,0,0,0,8,0,0,0,2,0,0,1,0,0,3,26,9,43,0.2
 590,631693,Israel,Ayuma,Ayuma,,17,740,Marítimo M.,CSM,3,MID,a,,145,1,0,0,4,0,0,0,1,0,0,0,0,0,3,11,13,45,0.0
-595,492943,Samuel,Bamba,Bamba,,17,740,Marítimo M.,CSM,4,FWD,a,,392,2,1,0,9,0,0,0,1,0,0,0,0,0,2,14,26,50,0.2
+595,492943,Samuel,Bamba,Bamba,,17,740,Marítimo M.,CSM,4,FWD,a,,463,2,1,0,11,0,0,0,1,0,0,0,0,0,3,14,28,50,0.2
 597,567889,Jesús,Santiago Pérez,Yellu Santiago,Yellu Santiago,17,740,Marítimo M.,CSM,3,MID,d,Lesão Desconhecida / Unknown Injury,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,44,0.0
 599,447091,Francisco,Barbosa Vieites,Fran Vieites,Fran Vieites,17,740,Marítimo M.,CSM,1,GK,a,,540,0,0,0,15,0,0,0,1,0,22,0,0,0,0,9,14,45,0.1
 604,470850,Bryan,Limbombe,Limbombe,,17,740,Marítimo M.,CSM,3,MID,a,,187,0,0,0,5,0,0,0,0,0,0,0,0,0,0,4,7,44,0.0
 608,684561,Ibrahim,Alani,Ibrahim Alani,,17,740,Marítimo M.,CSM,3,MID,a,,145,0,0,0,4,0,0,0,0,0,0,0,2,0,2,13,7,44,0.0
 643,493958,Nilton,Varela Lopes,Nilton Varela,Nilton Varela,17,740,Marítimo M.,CSM,2,DEF,a,,222,0,0,0,6,0,0,0,0,0,0,1,0,0,3,17,7,45,0.0
-685,458335,Mons,Bassouamina,Bassouamina,,17,740,Marítimo M.,CSM,3,MID,a,,163,0,0,0,6,0,0,0,0,0,0,0,0,0,3,4,10,50,0.0
+685,458335,Mons,Bassouamina,Bassouamina,,17,740,Marítimo M.,CSM,3,MID,a,,169,0,0,0,6,0,0,0,0,0,0,0,0,0,3,4,11,50,0.0
 1,250011,André Filipe,Lopes Almeida,André Almeida,,18,3530,Académico,AVFC,2,DEF,u,Transferido Definitivamente / Permanent Transfer,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,40,0.3
 2,504827,Anthony,Correia,Anthony Correia,,18,3530,Académico,AVFC,2,DEF,a,,1208,0,2,2,18,0,0,0,5,0,0,2,6,0,7,96,40,45,0.4
-3,707696,Gustavo,Abreu Costa,Gustavo Costa,,18,3530,Académico,AVFC,2,DEF,a,,624,0,0,1,13,0,0,0,2,0,0,0,2,0,2,42,16,43,0.1
+3,707696,Gustavo,Abreu Costa,Gustavo Costa,,18,3530,Académico,AVFC,2,DEF,a,,624,0,0,1,13,0,0,0,2,0,0,0,2,0,2,42,16,42,0.1
 4,546319,Igor,Milioransa,Igor Milioransa,,18,3530,Académico,AVFC,2,DEF,a,,135,0,0,0,3,0,0,0,1,0,0,0,0,0,1,9,1,38,0.2
-5,463440,Nikos,Michelis,Michelis,,18,3530,Académico,AVFC,2,DEF,a,,1208,0,0,2,19,0,0,0,2,0,0,0,18,0,1,149,46,45,0.4
+5,463440,Nikos,Michelis,Michelis,,18,3530,Académico,AVFC,2,DEF,a,,1208,0,0,2,19,0,0,0,2,0,0,0,18,0,1,149,46,45,0.5
 6,530129,Pedro Henrique,Barcelos Silva,Pedro Barcelos,,18,3530,Académico,AVFC,2,DEF,a,,159,0,0,0,2,0,0,0,0,0,0,0,0,0,2,15,7,43,0.0
-7,545555,Rúben Filipe,Gomes Pereira,Rúben Pereira,,18,3530,Académico,AVFC,2,DEF,a,,117,1,0,0,3,0,0,0,1,0,0,0,2,0,0,15,10,38,6.2
+7,545555,Rúben Filipe,Gomes Pereira,Rúben Pereira,,18,3530,Académico,AVFC,2,DEF,a,,117,1,0,0,3,0,0,0,1,0,0,0,2,0,0,15,10,38,6.3
 8,513423,Tomás,Caldas Januário Carvalho Domingos,Tomás Domingos,,18,3530,Académico,AVFC,2,DEF,a,,246,0,0,0,5,0,0,0,1,0,0,0,0,0,1,18,4,39,0.5
 9,444993,André,Clóvis Silva Filho,André Clóvis,,18,3530,Académico,AVFC,4,FWD,a,,1246,6,1,3,20,0,0,0,1,0,0,2,0,2,10,21,67,61,19.5
 10,695364,Lorougnon,Gohi,Gohi,,18,3530,Académico,AVFC,3,MID,a,,512,1,1,2,8,0,0,0,1,0,0,2,0,0,7,17,29,49,0.1
@@ -692,7 +692,7 @@ player_id,opta_id,first_name,second_name,web_name,known_name,team_id,team_opta_i
 22,677002,Simão,Silva,Simão Silva,,18,3530,Académico,AVFC,3,MID,n,Emprestado / On Loan,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,44,0.0
 23,588898,Tomás,Tavares Silva,Tavares Silva,,18,3530,Académico,AVFC,3,MID,n,Emprestado / On Loan,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,44,0.0
 24,596399,Álvaro José,Zamora Mata,Zamora,,18,3530,Académico,AVFC,3,MID,a,,408,0,0,0,8,0,0,0,1,0,0,0,0,0,2,11,13,53,0.1
-25,656753,João Guilherme,de Souza Crispim,João Guilherme,,18,3530,Académico,AVFC,3,MID,a,,1250,4,0,3,19,0,0,0,2,0,0,2,2,2,9,48,58,51,3.1
+25,656753,João Guilherme,de Souza Crispim,João Guilherme,,18,3530,Académico,AVFC,3,MID,a,,1250,4,0,3,19,0,0,0,2,0,0,2,2,2,9,48,58,51,3.2
 26,631703,Alejandro García,Mestanza,Mestanza,,18,3530,Académico,AVFC,3,MID,a,,430,0,3,0,10,0,0,0,4,0,0,0,2,0,9,24,24,49,0.1
 27,479272,Ewerton,Ferreira da Silva,Ewerton,,18,3530,Académico,AVFC,1,GK,a,,1350,0,0,2,22,0,0,0,1,0,59,0,0,0,0,26,57,42,15.6
 591,581841,Andro,Babic,Babic,,18,3530,Académico,AVFC,3,MID,a,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,44,0.2
